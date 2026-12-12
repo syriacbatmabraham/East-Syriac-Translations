@@ -798,12 +798,12 @@ yāwmānā (1) — this day (1)
 * lḥayābaÿn · "...as we have released our debtors" (Our Father Line 11)
 
 ܬܲܥܠܲܢ   [ʿ-l-l]   {Aphel impf. 2m.sg. + 1cp suff.}   (search: talan)
-taʿlan (1) — enter us (1)
-* lā taʿlan · "Do not enter us into testing" (Our Father Line 12)
+taʿlan (1) — bring us (1)
+* lā taʿlan · "Do not bring us to testing" (Our Father Line 12)
 
 ܢܸܣܝܘܿܢܵܐ   [n-s-ʾ]   {noun m.sg.emph.}   (search: nesyona)
 nesyōnā (1) — testing (1)
-* lnesyōnā · "Do not enter us into testing" (Our Father Line 12)
+* lnesyōnā · "Do not bring us to testing" (Our Father Line 12)
 
 ܐܸܠܵܐ   [ʾ-l-ʾ]   {conj.}   (search: ela)
 ʾelā (3) — but (1), rather (2)
