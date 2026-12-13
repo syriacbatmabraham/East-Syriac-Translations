@@ -1000,7 +1000,7 @@ r̈aḥmayk (1) — Your mercies (1)
 ܒܹܝܬ݂   [b-y-t]   {noun m.sg.cst.}   (search: beyt)
 bēyṯ (3) — the house of (1), House of (2)
 * bēyṯ · "From the house of Your treasure, rich and overflowing" (Ferial Slotha d'Sapra I, Line 7)
-* bēyṯ · "...is the wondrous House of refuge..." (Ferial Slotha d'Yateb b'Setareh Line 2)
+* bēyṯ · "...is the stunning House of refuge..." (Ferial Slotha d'Yateb b'Setareh Line 2)
 * bēyṯ · "The House of my refuge, the God in whom I trust" (Psalm 91 Line 7)
 
 ܓܲܙܵܟ݂   [g-z]   {noun m.sg.emph. + 2ms suff.}   (search: gazak)
@@ -3102,11 +3102,11 @@ mʿalay (1) — eminent (1)
 
 ܓܵܘܣܵܐ   [g-w-s]   {noun m.sg.emph.}   (search: gawsa)
 gāwsā (1) — refuge (1)
-* gāwsā · "...is the wondrous House of refuge..." (Ferial Slotha d'Yateb b'Setareh Line 2)
+* gāwsā · "...is the stunning House of refuge..." (Ferial Slotha d'Yateb b'Setareh Line 2)
 
 ܬܡܝܼܗܵܐ   [t-m-h]   {adj. m.sg.emph.}   (search: tmiha)
-tmīhā (1) — wondrous (1)
-* tmīhā · "...is the wondrous House of refuge..." (Ferial Slotha d'Yateb b'Setareh Line 2)
+tmīhā (1) — stunning (1)
+* tmīhā · "...is the stunning House of refuge..." (Ferial Slotha d'Yateb b'Setareh Line 2)
 
 ܒܵ݁ܗܬ݁ܝܼܢ   [b-h-t]   {Peal active ptcp. m.pl.abs.}   (search: bahtin)
 ḃāhṫīn (1) — not ashamed (1)
