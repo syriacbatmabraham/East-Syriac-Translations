@@ -265,7 +265,7 @@ Sundays and separately filed feasts are outside this collection. Ordinary forms 
 - 1st Tuesday EliYah Sleewa. Chaldean + Assyrian, `20/EliYah-Sleewa/01/02, 20/EliYah-Sleewa/01/02a`
 - (1st Wednesday EliYah Sleewa. Invariable Wednesday. Chaldean + Assyrian, `20/01, 20/01a`)
 - 1st Thursday EliYah Sleewa. Chaldean + Assyrian, `20/EliYah-Sleewa/01/04, 20/EliYah-Sleewa/01/04a`. The Chaldean excerpt ends at the Shabah shared by the parallel Assyrian office.
-- 1st Friday EliYah Sleewa. Chaldean only, `20/EliYah-Sleewa/01/05`. Assyrian witness omitted for Mar Papa. Chaldean ordinary form retained provisionally.
+- (1st Friday EliYah Sleewa omitted. Commemoration of Mar Papa the Catholicos)
 - 1st Saturday EliYah Sleewa. Chaldean + Assyrian, `20/EliYah-Sleewa/01/06`
 
 - 2nd Monday EliYah Sleewa. Chaldean + Assyrian, `20/EliYah-Sleewa/02/01, 20/EliYah-Sleewa/02/01a`
