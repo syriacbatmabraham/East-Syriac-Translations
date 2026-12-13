@@ -31,7 +31,7 @@ Sundays and separately filed feasts are outside this collection. Ordinary forms 
 - 4th Tuesday Annunciation. Chaldean + Assyrian, `20/Annunciation/04/02, 20/Annunciation/04/02a`
 - (4th Wednesday Annunciation. Invariable Wednesday. Chaldean + Assyrian, `20/02`)
 - 4th Thursday Annunciation. Chaldean + Assyrian, `20/Annunciation/04/04, 20/Annunciation/04/04a`
-- 4th Friday Annunciation. Chaldean + Assyrian, `20/Annunciation/04/05, 20/Annunciation/04/05a`. Assyrian rubric restricts it to Yalda falling on Saturday and joins it to the previous Friday. The Chaldean record catalogued under IV displays III in its title.
+- 4th Friday Annunciation. Chaldean + Assyrian, `20/Annunciation/04/05`. The Chaldean record is filed under IV and displays III in its title. Its hymn differs from III and agrees with the Assyrian IV hymn. The Chaldean source abbreviates the repeated Shabah. The Assyrian rubric restricts use to Yalda falling on Saturday and joins it to the previous Friday.
 - 4th Saturday Annunciation. Chaldean + Assyrian, `20/Annunciation/04/06, 20/Annunciation/04/06a`
 
 - 5th Monday Annunciation. Chaldean + Assyrian, `20/Annunciation/05/01, 20/Annunciation/05/01a`
@@ -81,7 +81,7 @@ Sundays and separately filed feasts are outside this collection. Ordinary forms 
 - (5th Monday Den’ha omitted. Monday of Ba’utha)
 - (5th Tuesday Den’ha omitted. Tuesday of Ba’utha)
 - (5th Wednesday Den’ha omitted. Wednesday of Ba’utha)
-- (5th Thursday Den’ha omitted. Thanksgiving after Ba’utha. Held for a check of the Ramsha assignment)
+- (5th Thursday Den’ha omitted. Festal Thanksgiving after Ba’utha)
 - (5th Friday Den’ha omitted. Festal commemoration of the Greek Fathers in the usual sequence)
 - 5th Saturday Den’ha. Chaldean + Assyrian, `20/Denha/05/06, 20/Denha/05/06a`
 
@@ -316,7 +316,7 @@ Sundays and separately filed feasts are outside this collection. Ordinary forms 
 - 1st Tuesday Mushe. Chaldean + Assyrian, `20/Mushe/01/02, 20/Mushe/01/02a`
 - (1st Wednesday Mushe. Invariable Wednesday. Chaldean + Assyrian, `20/01, 20/01a`)
 - 1st Thursday Mushe. Assyrian only, `20/Mushe/01/04a`. Chaldean Onitha heading has no hymn text.
-- 1st Friday Mushe. Chaldean + Assyrian, `20/Mushe/01/05, 20/Mushe/01/05a`. The Shabah refers to the finding of the Cross. The numbered offices have ordinary headings.
+- 1st Friday Mushe. Chaldean + Assyrian, `20/Mushe/01/05, 20/Mushe/01/05a`. Ordinary Friday with a Shabah referring to the finding of the Cross.
 - 1st Saturday Mushe. Chaldean + Assyrian, `20/Mushe/01/06`
 
 - 2nd Monday Mushe. Chaldean + Assyrian, `20/Mushe/02/01, 20/Mushe/02/01a`
@@ -346,7 +346,7 @@ Sundays and separately filed feasts are outside this collection. Ordinary forms 
 - 1st Tuesday Hallowing of the Church. Chaldean + Assyrian, `20/Hallowing/01/02, 20/Hallowing/01/02a`. The Chaldean hymn closely repeats its Monday hymn. The Assyrian Tuesday hymn differs.
 - (1st Wednesday Hallowing of the Church. Invariable Wednesday. Chaldean + Assyrian, `20/01, 20/01a`)
 - 1st Thursday Hallowing of the Church. Chaldean + Assyrian, `20/Hallowing/01/04`. The Chaldean excerpt ends at the Shabah shared by the parallel Assyrian office.
-- 1st Friday Hallowing of the Church. Chaldean only, `20/Hallowing/01/05`. Assyrian witness omitted for Mar Awgin and his companions. Chaldean ordinary form retained provisionally.
+- (1st Friday Hallowing of the Church omitted. Commemoration of Mar Awgin and his companions)
 - 1st Saturday Hallowing of the Church. Chaldean + Assyrian, `20/Hallowing/01/06, 20/Hallowing/01/06a`
 
 - 2nd Monday Hallowing of the Church. Chaldean + Assyrian, `20/Hallowing/02/01, 20/Hallowing/02/01a`
@@ -381,6 +381,6 @@ The Friday of the Departed occupies the last Friday before Lent. It can take an 
 ## Calendar notes
 
 - Hudra has separately headed Ba’utha Ramshas for all three days in both traditions. Its [Chaldean Ba’utha Wednesday](https://gbinu42.github.io/hudra/prayer/998778fa-7797-470c-bacf-b6671ac33551/) repeats the Onitha in the numbered Den’ha V entry. The [Assyrian Ba’utha Wednesday](https://gbinu42.github.io/hudra/prayer/8b2b2e1a-963b-4464-aa07-fe631392d605/) also gives the “Our help” hymn family. The Assyrian numbered Wednesday instead gives the ordinary Marian hymn.
-- [Chaldean Qurbana propers](https://chaldeanchurch.org/wp-content/uploads/Sunday-Propers-Naqpayatha-English.pdf) give a Thanksgiving for the Thursday following Ba’utha. Hudra files candidate Ramshas under Den’ha V Thursday. Their relation to the Thanksgiving office needs confirmation.
+- The Thursday following Ba’utha is the festal Thanksgiving. [Chaldean Qurbana propers](https://chaldeanchurch.org/wp-content/uploads/Sunday-Propers-Naqpayatha-English.pdf)
 - [Maclean’s calendar](https://www.bombaxo.com/an-east-syrian-kalendar-and-lectionary-maclean/) records several observances alongside the ordinary Resurrection and Apostles offices. The inventory identifies these where they affect a candidate. Actual use can vary by calendar.
 - The [Syro-Malabar Second Set calendar](https://www.syromalabarliturgy.org/assets/uploads/pdfs/beef9-2025-2026-panchangam-english-pdf-text-.pdf) and [Chaldean patriarchal calendar](https://stgeorgechaldeanparish.com.au/storage/images/PDFFiles/1764835214-Chaldean_2026%40Calendar.pdf) give seasonal dates for several feasts. This inventory records the numbered Hudra office witnesses and omits the feast propers.
