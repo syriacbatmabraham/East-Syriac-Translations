@@ -1,0 +1,512 @@
+Ramsha ID	Ramsha file	Hudra prayer UUIDs or Psalter source numbers
+01	01_Teshbohta_l'Alaha.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+02	02_Abun_d'b'Shmayya.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+02a	02a_Abun_d'b'Shmayya.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+03	03_Ferial_Slotha_d'Ramsha.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+03a	03a_Ferial_Slotha_d'Ramsha.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+04/01	04_Marmyata_d'Ramsha/01_Mondays.txt	11 12 13 14 15 16 17
+04/02	04_Marmyata_d'Ramsha/02_Tuesdays.txt	25 26 27 28 29 30
+04/03	04_Marmyata_d'Ramsha/03_Wednesdays.txt	62 63 64 65 66 67
+04/04	04_Marmyata_d'Ramsha/04_Thursdays.txt	96 97 98 99 100 101
+04/05	04_Marmyata_d'Ramsha/05_Fridays.txt	85 86 87 88
+04/06	04_Marmyata_d'Ramsha/06_Saturdays.txt	144 145 146 147 148 149 150
+05	05_Slotha_Daqdum_Laku_Mara.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+05a	05a_Slotha_Daqdum_Laku_Mara.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+06	06_Laku_Mara.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+06a	06a_Laku_Mara.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+07	07_Slotha_d'Wasar_Laku_Mara.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+08/01	08_Shuraye_w'Onyata_Daqdum/01_Former_Mondays.txt	02ad8920-2a6d-4331-8581-2f633b5ee1e6
+08/01a	08_Shuraye_w'Onyata_Daqdum/01a_Former_Mondays.txt	d23e89ea-c638-42e5-b7d0-b50fce80a367
+08/02	08_Shuraye_w'Onyata_Daqdum/02_Latter_Mondays.txt	cab3b3c6-589c-4de4-9fc5-4fc22b5b4556
+08/02a	08_Shuraye_w'Onyata_Daqdum/02a_Latter_Mondays.txt	52d761a2-27c6-4485-ad10-7c8ef14cb292
+08/03	08_Shuraye_w'Onyata_Daqdum/03_Former_Tuesdays.txt	3ef4f348-b5a3-434f-b250-fa1ff39775ea
+08/03a	08_Shuraye_w'Onyata_Daqdum/03a_Former_Tuesdays.txt	5406cc47-46ac-4c2a-89fa-7b31251bc702
+08/04	08_Shuraye_w'Onyata_Daqdum/04_Latter_Tuesdays.txt	f752c238-ac68-4e8f-a082-a0813b8b1fe4
+08/04a	08_Shuraye_w'Onyata_Daqdum/04a_Latter_Tuesdays.txt	37773297-9332-44fb-acd7-7ec69874f959
+08/05	08_Shuraye_w'Onyata_Daqdum/05_Former_Wednesdays.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+08/05a	08_Shuraye_w'Onyata_Daqdum/05a_Former_Wednesdays.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+08/06	08_Shuraye_w'Onyata_Daqdum/06_Latter_Wednesdays.txt	5e946a68-5a87-4517-8094-84033590e0de
+08/06a	08_Shuraye_w'Onyata_Daqdum/06a_Latter_Wednesdays.txt	8038f9c8-e68c-4f86-a6fb-ae8f3786db69
+08/07	08_Shuraye_w'Onyata_Daqdum/07_Former_Thursdays.txt	b80611cb-24bb-42f5-9033-790c1cba12a4
+08/07a	08_Shuraye_w'Onyata_Daqdum/07a_Former_Thursdays.txt	d562ec48-d532-4b96-af8d-91af7e8888fc
+08/08	08_Shuraye_w'Onyata_Daqdum/08_Latter_Thursdays.txt	9b81d2f6-aa09-4fbf-883a-db64849915b8
+08/08a	08_Shuraye_w'Onyata_Daqdum/08a_Latter_Thursdays.txt	c781e915-c8d5-4898-a96e-681d8bf2f9f8
+08/09	08_Shuraye_w'Onyata_Daqdum/09_First_Friday.txt	40687b03-d591-46b2-a7f0-109bc6344147
+08/09a	08_Shuraye_w'Onyata_Daqdum/09a_First_Friday.txt	7c77a392-be43-4564-92b7-2b28961bc337
+08/10	08_Shuraye_w'Onyata_Daqdum/10_Middle_Fridays.txt	1aa6359a-61f5-4b35-905f-9da7811e6127
+08/10a	08_Shuraye_w'Onyata_Daqdum/10a_Middle_Fridays.txt	651100fa-9353-4c4f-a775-980c1555b4b5
+08/11	08_Shuraye_w'Onyata_Daqdum/11_Last_Friday.txt	1909f2be-109b-4724-ba5e-cd22491b8435
+08/11a	08_Shuraye_w'Onyata_Daqdum/11a_Last_Friday.txt	e01e3119-be32-4328-9f38-dce92e62e3cf
+08/12	08_Shuraye_w'Onyata_Daqdum/12_Former_Saturdays.txt	aa61d892-b460-4c9c-bd4d-421721dd0aa5
+08/12a	08_Shuraye_w'Onyata_Daqdum/12a_Former_Saturdays.txt	e7f76181-33ce-470b-8428-4f737a04f53d
+08/13	08_Shuraye_w'Onyata_Daqdum/13_Latter_Saturdays.txt	8a61c0ef-f6c9-4907-a95e-a5ab406dfb5d
+08/13a	08_Shuraye_w'Onyata_Daqdum/13a_Latter_Saturdays.txt	63a80eff-9d0d-4249-8641-db9ad0585593
+09	09_Slotha_Daqdum_Marya_Qretak.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+10	10_Mazmore_d'Marya_Qretak.txt	140 141 11814 116 9729086f-aba3-42fa-98ec-c540e74c9525
+11	11_Slotha_d'Wasar_Marya_Qretak.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+11a	11a_Slotha_d'Wasar_Marya_Qretak.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+12/01	12_Shuraye_w'Onyata_d'Wasar/01_Former_Mondays.txt	02ad8920-2a6d-4331-8581-2f633b5ee1e6
+12/01a	12_Shuraye_w'Onyata_d'Wasar/01a_Former_Mondays.txt	d23e89ea-c638-42e5-b7d0-b50fce80a367
+12/02	12_Shuraye_w'Onyata_d'Wasar/02_Latter_Mondays.txt	cab3b3c6-589c-4de4-9fc5-4fc22b5b4556
+12/02a	12_Shuraye_w'Onyata_d'Wasar/02a_Latter_Mondays.txt	52d761a2-27c6-4485-ad10-7c8ef14cb292
+12/03	12_Shuraye_w'Onyata_d'Wasar/03_Former_Tuesdays.txt	3ef4f348-b5a3-434f-b250-fa1ff39775ea
+12/03a	12_Shuraye_w'Onyata_d'Wasar/03a_Former_Tuesdays.txt	5406cc47-46ac-4c2a-89fa-7b31251bc702
+12/04	12_Shuraye_w'Onyata_d'Wasar/04_Latter_Tuesdays.txt	f752c238-ac68-4e8f-a082-a0813b8b1fe4
+12/04a	12_Shuraye_w'Onyata_d'Wasar/04a_Latter_Tuesdays.txt	37773297-9332-44fb-acd7-7ec69874f959
+12/05	12_Shuraye_w'Onyata_d'Wasar/05_Former_Wednesdays.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+12/05a	12_Shuraye_w'Onyata_d'Wasar/05a_Former_Wednesdays.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+12/06	12_Shuraye_w'Onyata_d'Wasar/06_Latter_Wednesdays.txt	5e946a68-5a87-4517-8094-84033590e0de
+12/06a	12_Shuraye_w'Onyata_d'Wasar/06a_Latter_Wednesdays.txt	8038f9c8-e68c-4f86-a6fb-ae8f3786db69
+12/07	12_Shuraye_w'Onyata_d'Wasar/07_Former_Thursdays.txt	b80611cb-24bb-42f5-9033-790c1cba12a4
+12/07a	12_Shuraye_w'Onyata_d'Wasar/07a_Former_Thursdays.txt	d562ec48-d532-4b96-af8d-91af7e8888fc
+12/08	12_Shuraye_w'Onyata_d'Wasar/08_Latter_Thursdays.txt	9b81d2f6-aa09-4fbf-883a-db64849915b8
+12/08a	12_Shuraye_w'Onyata_d'Wasar/08a_Latter_Thursdays.txt	c781e915-c8d5-4898-a96e-681d8bf2f9f8
+12/09	12_Shuraye_w'Onyata_d'Wasar/09_First_Friday.txt	40687b03-d591-46b2-a7f0-109bc6344147
+12/09a	12_Shuraye_w'Onyata_d'Wasar/09a_First_Friday.txt	7c77a392-be43-4564-92b7-2b28961bc337
+12/10	12_Shuraye_w'Onyata_d'Wasar/10_Middle_Fridays.txt	1aa6359a-61f5-4b35-905f-9da7811e6127
+12/10a	12_Shuraye_w'Onyata_d'Wasar/10a_Middle_Fridays.txt	651100fa-9353-4c4f-a775-980c1555b4b5
+12/11	12_Shuraye_w'Onyata_d'Wasar/11_Last_Friday.txt	1909f2be-109b-4724-ba5e-cd22491b8435
+12/11a	12_Shuraye_w'Onyata_d'Wasar/11a_Last_Friday.txt	e01e3119-be32-4328-9f38-dce92e62e3cf
+12/12	12_Shuraye_w'Onyata_d'Wasar/12_Former_Saturdays.txt	aa61d892-b460-4c9c-bd4d-421721dd0aa5
+12/12a	12_Shuraye_w'Onyata_d'Wasar/12a_Former_Saturdays.txt	e7f76181-33ce-470b-8428-4f737a04f53d
+12/13	12_Shuraye_w'Onyata_d'Wasar/13_Latter_Saturdays.txt	8a61c0ef-f6c9-4907-a95e-a5ab406dfb5d
+12/13a	12_Shuraye_w'Onyata_d'Wasar/13a_Latter_Saturdays.txt	63a80eff-9d0d-4249-8641-db9ad0585593
+13	13_Karozutha_d'Ramsha_I.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+13a	13a_Karozutha_d'Ramsha_I.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+14	14_Karozutha_d'Ramsha_II.txt	0dbfcaa8-4f90-4e97-ac4b-4df71606f88a 462cb4cf-dd1e-4a57-8139-c72890c91d20
+14a	14a_Karozutha_d'Ramsha_II.txt	f1b133a0-112f-4725-a463-1bd2398378b6
+15	15_Slotha_d'Karozutha.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+16	16_Qandisha.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+17	17_Slotha_d'Wasar_Qandisha.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+18	18_Imposition_of_Hands.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+19	19_Slotha_Daqdum_Onitha_d'Ramsha.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+20/01	20_Onyata_d'Ramsha/01_Former_Wednesdays.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5 fb8ce583-8d19-4bc3-a7a2-52dc720e7471 94270498-0333-4cab-adcd-e0976c86fa21 69d34526-7dde-48ac-a481-3a5dcaf74760 0806899f-95ab-496e-b98a-012083bb4e29 efc39ca5-07d6-45e7-ba41-d1743f4678c7 e334a824-bb14-4b8f-b6c3-163bfc4c1151 4f5db853-2a81-48e6-abfe-a31020c1f73b 6968d6f5-8934-4893-a7ed-05783736b772 2e4e2a39-37b8-4337-9833-acb55edaada6 be7a47ae-f625-4c17-9198-3c2048f96fb9 2d4a78a7-2154-4fcb-ba0c-0c0f9c11f951 c6c9d8d7-256e-4e42-9fc8-443a902caea2 a279355c-3236-4cf6-a299-4ebd8fe20dd6 8f3d785f-a2ae-41a1-b53a-44d92bcc59d9 08cff7c2-5104-412e-86eb-ea5ee965b915 05c585ee-cfe8-4886-a08a-eded5af218ad 12b22f09-4d40-4eac-8575-47dbb3fb5c56 82dd92ec-9cda-423b-8de8-2f5d6cf62e60 2f28ff9a-c62f-441c-ac55-2face179b99e 16ca0324-9624-46a7-a750-eae82d067a83 b2ec6348-6b02-4b1b-9474-0af394ed8362 e50b1376-b31d-4402-bc91-20fcb4c9c0d4 00b9d537-6bd3-4053-b619-115c84cd8774
+20/01a	20_Onyata_d'Ramsha/01a_Former_Wednesdays.txt	9729086f-aba3-42fa-98ec-c540e74c9525 78ef3150-a8e4-4c68-b374-8ec25a1da3fd ee539da2-4229-429d-bf97-cf002c34d2ac dee717ac-f035-454c-975e-8b933f8008f8 5aa9db5f-1ed0-4c50-8a50-089264a6de08 e7ef6373-756f-4627-b387-0005005f069f ed8e9d82-32e6-43c2-b14d-0e212381be20 b8c814f0-83b3-4fd7-9065-a2667e042e49 23d517eb-aab9-4268-adf6-e0c078df74c4 c1d6e676-9343-4706-b6fd-f6071fbafd08 b09fa501-afc4-4540-be94-4578cd884d88 bc7db191-ff0f-43b6-b950-83c02c186637 ec9fa8f2-76bd-4171-a748-b5613c987c42 a49d43c2-20e3-4699-849b-c53c3a146069 6dd5828c-ce04-448c-b35d-eaef75f769ba 6cf72e4f-6d30-4290-ba9a-e26987ac43fe ba623467-b096-48e9-bd1f-9e3240a91342 f3ab98b3-46b1-4792-844a-515b54677d13 f8a3e6aa-a27d-403b-974d-c3e2f63c2c59 8c03c891-3e09-4ba8-ae80-88cad1c5d7c7 dd14fd4c-fd1b-4a4d-82c4-64a8dfd4d0f1 440c3aa1-ad56-449e-81ff-c998d32843d2 00bbf430-3055-4d35-bc98-74ead93c60e9 99315291-c9f3-40ff-af21-87bec1321d18 327ebd1d-17d4-4653-b9fa-9949ad250244
+20/02	20_Onyata_d'Ramsha/02_Latter_Wednesdays.txt	5e946a68-5a87-4517-8094-84033590e0de 8038f9c8-e68c-4f86-a6fb-ae8f3786db69 5c1b278e-5e8a-41a4-abeb-11bf130e1eff 8e0a574a-61d8-4ce7-9edc-a7d47bf1cb74 7162fc20-48eb-4509-a41d-4d383cc55931 2f3091b4-7a3b-49b9-b964-46ecab4fdd36 a6d76d9d-e39e-4622-af6c-aed3664da454 32ade94e-7424-42f4-b59e-052bbe22fb85 4afb0d32-1cfe-4fc6-a09b-d8cda7c84d6b 9f858a86-1429-4e26-a93e-82ef6fb7c384 15f0e5b8-6574-4963-b9ea-63a41b5379a2 de1d7b9e-8098-4ec5-b66e-53f0b3327513 26a0ad6a-cd5c-43bf-84b7-fba82125678e eae0f2f0-5db6-48be-a186-01444b0e6a21 5db15c35-ea67-434e-a786-e1af7a725e28 a9fcd3f7-b86b-4b49-b8f6-989156319d1e 52fe56aa-8271-4866-ba39-f001154f6909 dd29ab00-4a27-4e58-8a04-1c0e961d57f1 5bdc7bbf-45a7-4cad-951a-f6ad3f6c76fc 9c721802-7dc4-4c99-b36c-b71596cce7ea 08a7908e-95a9-48d7-a9bf-b80eb9d71677 cb2bb540-e568-4482-84b7-5f90395df5fc ba13ddcc-d158-49a5-963b-5f3c12bea07f 839ecefe-dccf-4202-9900-4abd3ebe3b94 1ea9656b-9f19-468c-8b9b-b8b417470393 e4b94d4b-5e8c-41c1-8256-005429363f33 d39f982f-84b6-4c3d-b971-2fcf934f1533 5c7f4766-9761-4c73-a2ab-b21d47b40244 00dbf476-8101-4abb-913e-a421f0cb1e7b 5d0dce2f-7ef9-4d57-89c5-8b9c460a21a0 42ef239c-02a5-4aaf-89c7-02c6e32034e9 40996613-50ca-4a14-9614-c13650c70f4e 9bde50e2-9737-499d-8a8e-f40a118726a1 bdbb70c2-8674-4709-84be-413fbd77fa42 0641ef5d-dab9-44b2-a8f4-24c426e85959 5d063523-044e-414f-857c-b823039df6c0 928678a8-9b99-4308-9dd3-e513c50dc476 65dcd565-c233-4320-ab80-5cdfd66e4594 776f3bd6-5239-460b-8b2e-5ecf9747d8d1 eb752fe1-b30f-4f67-b7eb-d210991997fe 784742ba-f66f-4ffc-a4ed-db83ee4cd62a 165fd3d3-2cec-494e-b235-facd05fad0f9 60996664-4663-48f0-8184-ada8597c97ea 3feeb995-163b-4e65-aeca-12cb11df567c 38c6a34a-7f18-43f1-9de0-3f8b5750f3d2 65509696-c38e-4930-bbda-84b7ec681ffd
+20/Annunciation/01/01	20_Onyata_d'Ramsha/Annunciation/01_Week_01/01_Monday.txt	02ad8920-2a6d-4331-8581-2f633b5ee1e6
+20/Annunciation/01/01a	20_Onyata_d'Ramsha/Annunciation/01_Week_01/01a_Monday.txt	d23e89ea-c638-42e5-b7d0-b50fce80a367
+20/Annunciation/01/02	20_Onyata_d'Ramsha/Annunciation/01_Week_01/02_Tuesday.txt	3ef4f348-b5a3-434f-b250-fa1ff39775ea
+20/Annunciation/01/02a	20_Onyata_d'Ramsha/Annunciation/01_Week_01/02a_Tuesday.txt	5406cc47-46ac-4c2a-89fa-7b31251bc702
+20/Annunciation/01/04	20_Onyata_d'Ramsha/Annunciation/01_Week_01/04_Thursday.txt	b80611cb-24bb-42f5-9033-790c1cba12a4 d562ec48-d532-4b96-af8d-91af7e8888fc
+20/Annunciation/01/05	20_Onyata_d'Ramsha/Annunciation/01_Week_01/05_Friday.txt	40687b03-d591-46b2-a7f0-109bc6344147
+20/Annunciation/01/05a	20_Onyata_d'Ramsha/Annunciation/01_Week_01/05a_Friday.txt	7c77a392-be43-4564-92b7-2b28961bc337
+20/Annunciation/01/06	20_Onyata_d'Ramsha/Annunciation/01_Week_01/06_Saturday.txt	aa61d892-b460-4c9c-bd4d-421721dd0aa5 e7f76181-33ce-470b-8428-4f737a04f53d
+20/Annunciation/02/01	20_Onyata_d'Ramsha/Annunciation/02_Week_02/01_Monday.txt	cab3b3c6-589c-4de4-9fc5-4fc22b5b4556
+20/Annunciation/02/01a	20_Onyata_d'Ramsha/Annunciation/02_Week_02/01a_Monday.txt	52d761a2-27c6-4485-ad10-7c8ef14cb292
+20/Annunciation/02/02	20_Onyata_d'Ramsha/Annunciation/02_Week_02/02_Tuesday.txt	f752c238-ac68-4e8f-a082-a0813b8b1fe4
+20/Annunciation/02/02a	20_Onyata_d'Ramsha/Annunciation/02_Week_02/02a_Tuesday.txt	37773297-9332-44fb-acd7-7ec69874f959
+20/Annunciation/02/04	20_Onyata_d'Ramsha/Annunciation/02_Week_02/04_Thursday.txt	9b81d2f6-aa09-4fbf-883a-db64849915b8 c781e915-c8d5-4898-a96e-681d8bf2f9f8
+20/Annunciation/02/05	20_Onyata_d'Ramsha/Annunciation/02_Week_02/05_Friday.txt	1aa6359a-61f5-4b35-905f-9da7811e6127
+20/Annunciation/02/05a	20_Onyata_d'Ramsha/Annunciation/02_Week_02/05a_Friday.txt	651100fa-9353-4c4f-a775-980c1555b4b5
+20/Annunciation/02/06	20_Onyata_d'Ramsha/Annunciation/02_Week_02/06_Saturday.txt	8a61c0ef-f6c9-4907-a95e-a5ab406dfb5d
+20/Annunciation/02/06a	20_Onyata_d'Ramsha/Annunciation/02_Week_02/06a_Saturday.txt	63a80eff-9d0d-4249-8641-db9ad0585593
+20/Annunciation/03/01	20_Onyata_d'Ramsha/Annunciation/03_Week_03/01_Monday.txt	a631027e-d99a-405d-b520-4d0cf96722e6
+20/Annunciation/03/01a	20_Onyata_d'Ramsha/Annunciation/03_Week_03/01a_Monday.txt	310c8b28-cf15-45b4-a0aa-b93843f934ad
+20/Annunciation/03/02	20_Onyata_d'Ramsha/Annunciation/03_Week_03/02_Tuesday.txt	25c577ac-6b1f-4e1b-8d73-4350532315a2
+20/Annunciation/03/02a	20_Onyata_d'Ramsha/Annunciation/03_Week_03/02a_Tuesday.txt	4c4f1b6d-deb5-4b8d-9107-0e7d8db4e020
+20/Annunciation/03/04	20_Onyata_d'Ramsha/Annunciation/03_Week_03/04_Thursday.txt	2ffdf95f-5601-44b7-95cc-25bc4ae58326
+20/Annunciation/03/04a	20_Onyata_d'Ramsha/Annunciation/03_Week_03/04a_Thursday.txt	5e8c1eb7-d5ef-4f8e-a9c6-0894f5f9d4ec
+20/Annunciation/03/05	20_Onyata_d'Ramsha/Annunciation/03_Week_03/05_Friday.txt	ee0f20be-1f5c-42f1-9f4f-8cad47566995
+20/Annunciation/03/05a	20_Onyata_d'Ramsha/Annunciation/03_Week_03/05a_Friday.txt	1ed9e7c8-12df-4c62-93d2-65fdaadae192
+20/Annunciation/03/06	20_Onyata_d'Ramsha/Annunciation/03_Week_03/06_Saturday.txt	23acfc4d-1179-4d20-a828-2cbbaa2f6cb8
+20/Annunciation/03/06a	20_Onyata_d'Ramsha/Annunciation/03_Week_03/06a_Saturday.txt	e256a5c2-b2b3-44fa-96a4-832a01daf6a0
+20/Annunciation/04/01	20_Onyata_d'Ramsha/Annunciation/04_Week_04/01_Monday.txt	4c6f4bdf-a78f-4e28-8503-dd5afbb8f6cb
+20/Annunciation/04/01a	20_Onyata_d'Ramsha/Annunciation/04_Week_04/01a_Monday.txt	877b84e8-c3e7-4237-9d47-1ea0304cd9dc
+20/Annunciation/04/02	20_Onyata_d'Ramsha/Annunciation/04_Week_04/02_Tuesday.txt	6ecd94f8-ff7d-40a5-bc82-22373c217595
+20/Annunciation/04/02a	20_Onyata_d'Ramsha/Annunciation/04_Week_04/02a_Tuesday.txt	5b34e451-2b94-48d9-a6d1-7ed5a50b5dcc
+20/Annunciation/04/04	20_Onyata_d'Ramsha/Annunciation/04_Week_04/04_Thursday.txt	53c75d9f-4207-4237-b1b1-2cf6028c585d
+20/Annunciation/04/04a	20_Onyata_d'Ramsha/Annunciation/04_Week_04/04a_Thursday.txt	adf6b8dc-ba0b-4e64-b109-1cf4fcc3e7c1
+20/Annunciation/04/05	20_Onyata_d'Ramsha/Annunciation/04_Week_04/05_Friday.txt	1909f2be-109b-4724-ba5e-cd22491b8435 e01e3119-be32-4328-9f38-dce92e62e3cf
+20/Annunciation/04/06	20_Onyata_d'Ramsha/Annunciation/04_Week_04/06_Saturday.txt	c7391750-2dcc-43fa-94ef-90dccc5ef1bd
+20/Annunciation/04/06a	20_Onyata_d'Ramsha/Annunciation/04_Week_04/06a_Saturday.txt	a06b8e1e-d704-483f-a98e-699818d7d040
+20/Annunciation/05/01	20_Onyata_d'Ramsha/Annunciation/05_Week_05/01_Monday.txt	c5c8afd8-7222-4080-982d-6ee812ac0a25
+20/Annunciation/05/01a	20_Onyata_d'Ramsha/Annunciation/05_Week_05/01a_Monday.txt	95185178-ee99-42ce-9fff-8a515001a852
+20/Annunciation/05/02	20_Onyata_d'Ramsha/Annunciation/05_Week_05/02_Tuesday.txt	642e69f4-4011-4673-89dd-d06b6dde3100 0dc07f64-d6c9-436b-b796-705c512deeca
+20/Annunciation/05/04	20_Onyata_d'Ramsha/Annunciation/05_Week_05/04_Thursday.txt	05fe5f72-ef8f-4b44-a65d-f20979f76645
+20/Annunciation/05/04a	20_Onyata_d'Ramsha/Annunciation/05_Week_05/04a_Thursday.txt	9bd5c4e7-220d-4382-9e71-370b3e7871a8
+20/Annunciation/05/05	20_Onyata_d'Ramsha/Annunciation/05_Week_05/05_Friday.txt	30870ed2-1c18-4f6c-94c2-8909fa1c757a
+20/Annunciation/05/05a	20_Onyata_d'Ramsha/Annunciation/05_Week_05/05a_Friday.txt	4fc03ee1-8059-4db2-9eb5-fb27474ff84f
+20/Annunciation/05/06	20_Onyata_d'Ramsha/Annunciation/05_Week_05/06_Saturday.txt	d8adfd94-f181-4826-bbbd-69edcc5ed2f8
+20/Annunciation/05/06a	20_Onyata_d'Ramsha/Annunciation/05_Week_05/06a_Saturday.txt	98e14bf8-645d-465e-b886-7caaa7f8c955
+20/Annunciation/06/01	20_Onyata_d'Ramsha/Annunciation/06_Week_06/01_Monday.txt	37e80b94-23b9-4cce-98b5-54c11937c5ca
+20/Annunciation/06/01a	20_Onyata_d'Ramsha/Annunciation/06_Week_06/01a_Monday.txt	ab7bb626-309a-4622-89b7-7bbccd7d64d5
+20/Annunciation/06/02	20_Onyata_d'Ramsha/Annunciation/06_Week_06/02_Tuesday.txt	3c14e0a8-66c3-4180-b4b3-b46dd00b8abf
+20/Annunciation/06/02a	20_Onyata_d'Ramsha/Annunciation/06_Week_06/02a_Tuesday.txt	68e2ff89-9bc2-4b7d-ad04-ff427c36f132
+20/Annunciation/06/04	20_Onyata_d'Ramsha/Annunciation/06_Week_06/04_Thursday.txt	bbc03875-5c27-443a-b75f-6a7cce219b11 624469f7-61b0-4c50-817a-48b9523e2117
+20/Annunciation/06/06	20_Onyata_d'Ramsha/Annunciation/06_Week_06/06_Saturday.txt	bfa47607-38d4-4c1d-ab5a-e20faccb06f1 d1c8b518-b4f1-49e6-8b2c-08543bb9f55f
+20/Apostles/01/01	20_Onyata_d'Ramsha/Apostles/01_Week_01/01_Monday.txt	3513604b-77c8-408d-b566-1890aa98757b ed600269-d946-4abe-9e61-e49f107371a8
+20/Apostles/01/02	20_Onyata_d'Ramsha/Apostles/01_Week_01/02_Tuesday.txt	21912d9a-7f84-4c1e-9e82-8befed834f22
+20/Apostles/01/02a	20_Onyata_d'Ramsha/Apostles/01_Week_01/02a_Tuesday.txt	b7ee5656-4bfe-4efb-a0c5-5dc5ba6493b1
+20/Apostles/01/04	20_Onyata_d'Ramsha/Apostles/01_Week_01/04_Thursday.txt	2cc13782-21e7-45b9-a67f-5d1c15a48b67
+20/Apostles/01/04a	20_Onyata_d'Ramsha/Apostles/01_Week_01/04a_Thursday.txt	055efb65-03ec-4124-b5df-a97c11eec670
+20/Apostles/01/06	20_Onyata_d'Ramsha/Apostles/01_Week_01/06_Saturday.txt	60554564-ed53-45e4-8e28-44a847525aa3
+20/Apostles/01/06a	20_Onyata_d'Ramsha/Apostles/01_Week_01/06a_Saturday.txt	057ca26b-3066-4c64-a8fc-27e4b5419d28
+20/Apostles/02/01	20_Onyata_d'Ramsha/Apostles/02_Week_02/01_Monday.txt	a05f620d-c148-4c82-8a79-9c935246fcbc
+20/Apostles/02/01a	20_Onyata_d'Ramsha/Apostles/02_Week_02/01a_Monday.txt	fbd6d3a9-b5f5-45bf-9136-9aed548e16fa
+20/Apostles/02/02	20_Onyata_d'Ramsha/Apostles/02_Week_02/02_Tuesday.txt	3f0227db-09c5-46fe-9195-f147f1b4f8c0
+20/Apostles/02/02a	20_Onyata_d'Ramsha/Apostles/02_Week_02/02a_Tuesday.txt	8d54e9a5-7fa3-4e99-8746-8efd1a77b036
+20/Apostles/02/04a	20_Onyata_d'Ramsha/Apostles/02_Week_02/04a_Thursday.txt	5f511fa9-e306-4891-b201-b8a8c47162cb
+20/Apostles/02/05	20_Onyata_d'Ramsha/Apostles/02_Week_02/05_Friday.txt	7f1cd3e6-45ef-45fd-a675-f56ba48ddc2d
+20/Apostles/02/05a	20_Onyata_d'Ramsha/Apostles/02_Week_02/05a_Friday.txt	2b321546-dea0-4b2b-a6a4-7ea96d35e038
+20/Apostles/02/06	20_Onyata_d'Ramsha/Apostles/02_Week_02/06_Saturday.txt	df46f05f-e878-4c4d-97f1-07b114f10a13
+20/Apostles/02/06a	20_Onyata_d'Ramsha/Apostles/02_Week_02/06a_Saturday.txt	d47ad1cc-4c41-4106-89d8-476d5fa568cb
+20/Apostles/03/01	20_Onyata_d'Ramsha/Apostles/03_Week_03/01_Monday.txt	3b594301-6e5a-4ad9-be84-52d6593f6022
+20/Apostles/03/01a	20_Onyata_d'Ramsha/Apostles/03_Week_03/01a_Monday.txt	8045b108-d8bf-4d12-bce9-08a9ff118301
+20/Apostles/03/02	20_Onyata_d'Ramsha/Apostles/03_Week_03/02_Tuesday.txt	2967a811-3cad-4d54-b38b-02f772915590
+20/Apostles/03/02a	20_Onyata_d'Ramsha/Apostles/03_Week_03/02a_Tuesday.txt	03ed1795-2677-463c-8a9b-97cbedb90278
+20/Apostles/03/04	20_Onyata_d'Ramsha/Apostles/03_Week_03/04_Thursday.txt	b55efcdc-a9fe-4cd2-b481-4b486473e5d9
+20/Apostles/03/04a	20_Onyata_d'Ramsha/Apostles/03_Week_03/04a_Thursday.txt	676e6ba5-c74e-4200-b44a-e3acaa042d95
+20/Apostles/03/05a	20_Onyata_d'Ramsha/Apostles/03_Week_03/05a_Friday.txt	918b1a74-cbbf-4776-a65b-1b9af1e0b3cf
+20/Apostles/03/06	20_Onyata_d'Ramsha/Apostles/03_Week_03/06_Saturday.txt	0def0132-cdef-4cd0-a597-fb3bcb65e30c
+20/Apostles/03/06a	20_Onyata_d'Ramsha/Apostles/03_Week_03/06a_Saturday.txt	d74b4360-e0b2-4287-a0e8-92247fe2905f
+20/Apostles/04/01	20_Onyata_d'Ramsha/Apostles/04_Week_04/01_Monday.txt	94ea0f56-137e-4e48-a303-54ab63adffa9
+20/Apostles/04/01a	20_Onyata_d'Ramsha/Apostles/04_Week_04/01a_Monday.txt	30f3902a-ebb0-4725-bfdd-aa14df4ec4cf
+20/Apostles/04/02	20_Onyata_d'Ramsha/Apostles/04_Week_04/02_Tuesday.txt	0a9afd12-a312-4c1c-aae9-56afeeae7e1c
+20/Apostles/04/02a	20_Onyata_d'Ramsha/Apostles/04_Week_04/02a_Tuesday.txt	b1d78689-f7be-448d-ab40-ed7bafca3419
+20/Apostles/04/04	20_Onyata_d'Ramsha/Apostles/04_Week_04/04_Thursday.txt	a6b6866f-a80e-4f85-978f-9489376fe84e fb38b51d-0cf6-43e2-b3ee-19f22ea8d98b
+20/Apostles/04/05	20_Onyata_d'Ramsha/Apostles/04_Week_04/05_Friday.txt	6190dbf2-f840-4745-95b3-c591dab3f275
+20/Apostles/04/05a	20_Onyata_d'Ramsha/Apostles/04_Week_04/05a_Friday.txt	34cf92b1-3221-4ff7-8e23-a15cdb3083e3
+20/Apostles/04/06	20_Onyata_d'Ramsha/Apostles/04_Week_04/06_Saturday.txt	e8df9873-727a-450b-9f9a-170278b735bd 03bf352a-c14d-4634-86a0-ace43081eb45
+20/Apostles/05/01	20_Onyata_d'Ramsha/Apostles/05_Week_05/01_Monday.txt	5a295005-3e57-407c-bcc4-0ef0bc9d42c7
+20/Apostles/05/01a	20_Onyata_d'Ramsha/Apostles/05_Week_05/01a_Monday.txt	f4eca4c4-7147-40ee-b88e-66c516ac262a
+20/Apostles/05/02	20_Onyata_d'Ramsha/Apostles/05_Week_05/02_Tuesday.txt	90872912-41f3-4c04-90a9-5e8bc7ef964b
+20/Apostles/05/02a	20_Onyata_d'Ramsha/Apostles/05_Week_05/02a_Tuesday.txt	e3d9426f-f3df-4b55-b124-fdab35ea8bfe
+20/Apostles/05/04	20_Onyata_d'Ramsha/Apostles/05_Week_05/04_Thursday.txt	0b0e01a4-3428-4109-8f70-44dd35c73566 1e391d2d-a078-4b8b-8e71-7d79b4ea0aad
+20/Apostles/05/05	20_Onyata_d'Ramsha/Apostles/05_Week_05/05_Friday.txt	92384a32-a0e4-4e80-beff-642a2ffa8d39
+20/Apostles/05/05a	20_Onyata_d'Ramsha/Apostles/05_Week_05/05a_Friday.txt	c3c56279-e0d1-41db-8166-08f365b12058
+20/Apostles/05/06	20_Onyata_d'Ramsha/Apostles/05_Week_05/06_Saturday.txt	69ab5e41-face-4c1c-a223-bb4499cf85ca
+20/Apostles/05/06a	20_Onyata_d'Ramsha/Apostles/05_Week_05/06a_Saturday.txt	c238e3e5-1368-4d76-b898-7594824156cf
+20/Apostles/06/01	20_Onyata_d'Ramsha/Apostles/06_Week_06/01_Monday.txt	b7372536-a23a-418c-a837-9c22c9b16144
+20/Apostles/06/01a	20_Onyata_d'Ramsha/Apostles/06_Week_06/01a_Monday.txt	1e37299e-43a6-4d4f-a75f-edcabc9e0fbe
+20/Apostles/06/02	20_Onyata_d'Ramsha/Apostles/06_Week_06/02_Tuesday.txt	1f2c2227-8e51-4d10-9586-660474926aff
+20/Apostles/06/02a	20_Onyata_d'Ramsha/Apostles/06_Week_06/02a_Tuesday.txt	245a46f7-e497-4d6c-8ed3-9c8930de1cc2
+20/Apostles/06/04	20_Onyata_d'Ramsha/Apostles/06_Week_06/04_Thursday.txt	8eb0b29e-9cfd-4f0d-b655-df90690af2be d40bd89d-b58f-4235-93f8-a5b27c5fa1ca
+20/Apostles/06/05	20_Onyata_d'Ramsha/Apostles/06_Week_06/05_Friday.txt	60016699-8fa2-4261-8cf6-a00422bed3e0
+20/Apostles/06/06	20_Onyata_d'Ramsha/Apostles/06_Week_06/06_Saturday.txt	0c503ae1-b916-4cca-aee4-dbd2f82a6f51
+20/Apostles/06/06a	20_Onyata_d'Ramsha/Apostles/06_Week_06/06a_Saturday.txt	61b17acb-1f99-4b03-bbb4-939e8359ef25
+20/Apostles/07/01	20_Onyata_d'Ramsha/Apostles/07_Week_07/01_Monday.txt	d36f37cc-1e87-4068-bdd6-11ebe0850492
+20/Apostles/07/01a	20_Onyata_d'Ramsha/Apostles/07_Week_07/01a_Monday.txt	0315df42-82e0-402b-b784-0f46b2133599
+20/Apostles/07/02	20_Onyata_d'Ramsha/Apostles/07_Week_07/02_Tuesday.txt	8ed7e2f6-ab65-49bd-800e-642b1cb309a0
+20/Apostles/07/02a	20_Onyata_d'Ramsha/Apostles/07_Week_07/02a_Tuesday.txt	20451801-972f-4ce8-a8c9-d9cacf89ad86
+20/Apostles/07/04	20_Onyata_d'Ramsha/Apostles/07_Week_07/04_Thursday.txt	704a8966-b136-4a4e-adb0-050f1e2b6511
+20/Apostles/07/04a	20_Onyata_d'Ramsha/Apostles/07_Week_07/04a_Thursday.txt	8d74aaa9-e4a1-4136-963b-b1a74199d473
+20/Apostles/07/06	20_Onyata_d'Ramsha/Apostles/07_Week_07/06_Saturday.txt	ba4d4c71-de7e-480f-84b9-5310d516ac2a
+20/Apostles/07/06a	20_Onyata_d'Ramsha/Apostles/07_Week_07/06a_Saturday.txt	b236d092-0046-45ad-8a9a-3f6ba3796b57
+20/Hallowing/01/01	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/01_Monday.txt	1a6414e1-c397-4f3d-abb3-cee2a24c261c
+20/Hallowing/01/01a	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/01a_Monday.txt	e5b01a6a-0c06-490d-a6f3-7b9e330d3d64
+20/Hallowing/01/02	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/02_Tuesday.txt	a665e37e-0f87-4ecc-89b0-a1474eaa2639
+20/Hallowing/01/02a	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/02a_Tuesday.txt	9d9ecf9a-de66-4ee8-93fa-42816dc14a56
+20/Hallowing/01/04	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/04_Thursday.txt	be83b035-5778-4d52-93c8-4244a0dcfd17 6e5266a5-67b3-4fc4-acee-1db4ce0f528b
+20/Hallowing/01/06	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/06_Saturday.txt	c19e240f-e778-4f74-b901-4ef6dac616f7
+20/Hallowing/01/06a	20_Onyata_d'Ramsha/Dedication of the Church/01_Week_01/06a_Saturday.txt	ec135dfb-1657-4c49-a4b0-29f8c319a02f
+20/Hallowing/02/01	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/01_Monday.txt	2dda5175-09ba-46f7-9889-41f2f059a96b
+20/Hallowing/02/01a	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/01a_Monday.txt	cf0358a2-d052-4d1f-a0e1-1f8994f46c64
+20/Hallowing/02/02	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/02_Tuesday.txt	ece247bf-b0dd-406b-9c92-9d1b1f1101a8
+20/Hallowing/02/02a	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/02a_Tuesday.txt	23c11e73-6445-447d-85ff-be36cb44335c
+20/Hallowing/02/04	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/04_Thursday.txt	6b6f4032-4915-4862-af34-be94e9a64b64 23ed4120-bc24-4a9f-976d-ab9c4214ad70
+20/Hallowing/02/05	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/05_Friday.txt	aeca9669-caa1-43b1-9d07-44c7665e9560
+20/Hallowing/02/05a	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/05a_Friday.txt	69496a79-8c22-4f06-b915-fb047ac3d0e4
+20/Hallowing/02/06	20_Onyata_d'Ramsha/Dedication of the Church/02_Week_02/06_Saturday.txt	d02d4273-a647-492e-892a-2e34babf7b33 2756cccf-3322-4018-ad64-5fbc6560c208
+20/Hallowing/03/01	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/01_Monday.txt	41b2f331-c0e1-48cb-a93b-6d7fbd01ec71
+20/Hallowing/03/01a	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/01a_Monday.txt	fa9c4b14-5c5c-455d-8725-f145e44c71c3
+20/Hallowing/03/02	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/02_Tuesday.txt	90f772e9-28f7-40dc-9496-326385c1b986
+20/Hallowing/03/02a	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/02a_Tuesday.txt	0ca5d6e6-8415-47f1-aeb1-213aca80f5de
+20/Hallowing/03/04	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/04_Thursday.txt	451bb5b1-9dd8-41a4-86d5-6f27cfc3a3ae
+20/Hallowing/03/04a	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/04a_Thursday.txt	8529ad57-af10-4bc4-9228-644a7c98a004
+20/Hallowing/03/05	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/05_Friday.txt	9570e67a-5a00-4d0e-b2bb-d66c58233b26
+20/Hallowing/03/05a	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/05a_Friday.txt	c715cd37-6ef6-436f-9b51-26ac5852b5fd
+20/Hallowing/03/06	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/06_Saturday.txt	cd5b9dcc-1b4e-4455-aa09-9b5df19cb2ec
+20/Hallowing/03/06a	20_Onyata_d'Ramsha/Dedication of the Church/03_Week_03/06a_Saturday.txt	ff918c1e-6210-4403-987a-0f4e998537d0
+20/Hallowing/04/01	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/01_Monday.txt	d166b909-8d68-4c74-8c2c-53e5606778b1
+20/Hallowing/04/01a	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/01a_Monday.txt	afae91ba-4512-4f50-bd8f-6b9d15b8e10c
+20/Hallowing/04/02	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/02_Tuesday.txt	9f17fd0f-81c0-4817-8de3-931b17749c1d 448bcd21-fd8c-43c9-ac07-a7fb838e32bd
+20/Hallowing/04/04	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/04_Thursday.txt	98da367d-8dd8-44ce-8619-b4f4d77a58dc
+20/Hallowing/04/04a	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/04a_Thursday.txt	e761f746-23f9-42dd-997b-4b8338cb40ba
+20/Hallowing/04/05	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/05_Friday.txt	30402240-aa5d-48f0-b70e-15c8731036dc
+20/Hallowing/04/05a	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/05a_Friday.txt	4228d195-9373-4bd9-bb5f-b165cc1262c4
+20/Hallowing/04/06	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/06_Saturday.txt	873ee09f-6794-4bfe-8a77-971fd73717dd
+20/Hallowing/04/06a	20_Onyata_d'Ramsha/Dedication of the Church/04_Week_04/06a_Saturday.txt	0b74cb47-f498-46c8-85f1-3ab8372b77a7
+20/Denha/01/01	20_Onyata_d'Ramsha/Denha/01_Week_01/01_Monday.txt	6b9921aa-dc10-4299-8637-f30c7c541b8d
+20/Denha/01/01a	20_Onyata_d'Ramsha/Denha/01_Week_01/01a_Monday.txt	ca6068f7-d915-4700-bed0-b0018d4b9be4
+20/Denha/01/02	20_Onyata_d'Ramsha/Denha/01_Week_01/02_Tuesday.txt	d56ea829-951e-4952-9e87-88688f8097e4
+20/Denha/01/02a	20_Onyata_d'Ramsha/Denha/01_Week_01/02a_Tuesday.txt	39f16480-c3fd-4ef1-964e-e6de6702e588
+20/Denha/01/04	20_Onyata_d'Ramsha/Denha/01_Week_01/04_Thursday.txt	c8dd9a11-c178-4aaf-85a5-94329507bcb4 282f7c65-e954-4154-8e7d-cc22194ce0ff
+20/Denha/01/06	20_Onyata_d'Ramsha/Denha/01_Week_01/06_Saturday.txt	66b31701-f703-436c-9b74-9edbd5d041cc
+20/Denha/01/06a	20_Onyata_d'Ramsha/Denha/01_Week_01/06a_Saturday.txt	1602574f-cbc8-4881-8c3e-9621e4e17f4a
+20/Denha/02/01	20_Onyata_d'Ramsha/Denha/02_Week_02/01_Monday.txt	c52a514a-1bcf-406f-b6b3-83a81f0759c2
+20/Denha/02/01a	20_Onyata_d'Ramsha/Denha/02_Week_02/01a_Monday.txt	7e6ecb9a-347d-4eee-baac-e52b2021080f
+20/Denha/02/02	20_Onyata_d'Ramsha/Denha/02_Week_02/02_Tuesday.txt	70f4dc20-ee68-40e2-89ce-2c0f40276a97 9fb42a7f-df95-4024-ba3c-6a2b449eb1be
+20/Denha/02/04	20_Onyata_d'Ramsha/Denha/02_Week_02/04_Thursday.txt	93e6afe5-e992-48ec-addf-ba37194d5d32 b7db51fc-b53e-468a-b09b-909ff4964c89
+20/Denha/02/06	20_Onyata_d'Ramsha/Denha/02_Week_02/06_Saturday.txt	5ef3561b-5872-4091-9a6e-b47a9232bc4f ea703d7f-7658-47e1-b529-9f0dd25f024a
+20/Denha/03/01	20_Onyata_d'Ramsha/Denha/03_Week_03/01_Monday.txt	bd40883d-d66b-47c3-b30b-2f9259936cf8
+20/Denha/03/01a	20_Onyata_d'Ramsha/Denha/03_Week_03/01a_Monday.txt	aa4a852c-e7ac-4780-bee8-eee3efa589e8
+20/Denha/03/02	20_Onyata_d'Ramsha/Denha/03_Week_03/02_Tuesday.txt	12914281-6a49-4bfc-bb8c-bc245b404361 490a0139-2c64-4eb6-a395-6dbf2a99624a
+20/Denha/03/04	20_Onyata_d'Ramsha/Denha/03_Week_03/04_Thursday.txt	9e888eb2-3c73-45ff-a2eb-782968149215
+20/Denha/03/04a	20_Onyata_d'Ramsha/Denha/03_Week_03/04a_Thursday.txt	f1fc45f6-d2eb-4f56-a060-c2f869cc1526
+20/Denha/03/06	20_Onyata_d'Ramsha/Denha/03_Week_03/06_Saturday.txt	92d8f329-b382-4249-a627-c016d00ce321
+20/Denha/03/06a	20_Onyata_d'Ramsha/Denha/03_Week_03/06a_Saturday.txt	c4e84855-fdcf-4823-beb8-44984830a51a
+20/Denha/04/01	20_Onyata_d'Ramsha/Denha/04_Week_04/01_Monday.txt	d5afff96-12b2-4fa7-84e1-b3ee1dc8a358
+20/Denha/04/01a	20_Onyata_d'Ramsha/Denha/04_Week_04/01a_Monday.txt	10ba4161-4576-4d01-955c-bff05aedf8cc
+20/Denha/04/02	20_Onyata_d'Ramsha/Denha/04_Week_04/02_Tuesday.txt	abba6551-04b9-4651-beb3-9f72501c9c85
+20/Denha/04/02a	20_Onyata_d'Ramsha/Denha/04_Week_04/02a_Tuesday.txt	5d715f74-36fe-479a-8a38-15dad8d37eef
+20/Denha/04/04	20_Onyata_d'Ramsha/Denha/04_Week_04/04_Thursday.txt	1874bfc7-c579-4a0e-8264-87783efa1271 5b0d9724-4f5a-42d7-82fe-607787403f88
+20/Denha/04/06	20_Onyata_d'Ramsha/Denha/04_Week_04/06_Saturday.txt	72242174-5628-4f35-bcc5-80aa4f0dc290
+20/Denha/05/06	20_Onyata_d'Ramsha/Denha/05_Week_05/06_Saturday.txt	3a5d6fcd-5a46-43da-8b50-d2c49556aae9
+20/Denha/05/06a	20_Onyata_d'Ramsha/Denha/05_Week_05/06a_Saturday.txt	87b658a6-f79c-4fdd-afc6-fbdc7a7ee4dd
+20/Denha/06/01	20_Onyata_d'Ramsha/Denha/06_Week_06/01_Monday.txt	3b26d123-3ac0-4527-8fe5-d38915515d85
+20/Denha/06/01a	20_Onyata_d'Ramsha/Denha/06_Week_06/01a_Monday.txt	efafe816-8c8b-44d9-9d76-6ab691318eb1
+20/Denha/06/02	20_Onyata_d'Ramsha/Denha/06_Week_06/02_Tuesday.txt	6bb863b2-685f-4b5e-8328-6343aa4caa72 4c1a6f82-bdf1-4097-adf0-002e1d8749ad
+20/Denha/06/04	20_Onyata_d'Ramsha/Denha/06_Week_06/04_Thursday.txt	d3b04f18-bc59-4844-be1e-c6bad287b079 76a6855c-fc26-49da-8c50-41735585e2ff
+20/Denha/06/06	20_Onyata_d'Ramsha/Denha/06_Week_06/06_Saturday.txt	7bdc3ebb-2820-46c9-8ca7-32a5448ff300
+20/Denha/06/06a	20_Onyata_d'Ramsha/Denha/06_Week_06/06a_Saturday.txt	32730abb-7d7f-4039-95de-0fcd4a6563ca
+20/Denha/07/01	20_Onyata_d'Ramsha/Denha/07_Week_07/01_Monday.txt	509d9a26-6a21-40dd-b8de-c3b7ae9b4c4a
+20/Denha/07/01a	20_Onyata_d'Ramsha/Denha/07_Week_07/01a_Monday.txt	bad12e2a-df7a-48f5-8bb3-9959bf60dd75
+20/Denha/07/02	20_Onyata_d'Ramsha/Denha/07_Week_07/02_Tuesday.txt	d0169a13-ecc2-4850-9044-e2ceba254fbb
+20/Denha/07/02a	20_Onyata_d'Ramsha/Denha/07_Week_07/02a_Tuesday.txt	9e7cb776-cc9f-4a6e-94cb-821b871d8220
+20/Denha/07/04	20_Onyata_d'Ramsha/Denha/07_Week_07/04_Thursday.txt	5d67ecb1-7649-45a2-bcdb-6437fc4b4798 9df54200-7166-442e-9a16-e4dd89c720e6
+20/Denha/07/06	20_Onyata_d'Ramsha/Denha/07_Week_07/06_Saturday.txt	f09c0af8-02dc-428c-a286-8cc5171c5ff3
+20/Denha/07/06a	20_Onyata_d'Ramsha/Denha/07_Week_07/06a_Saturday.txt	52b891fa-dd00-4d8a-ad4b-fb343abe1ff5
+20/Denha/08/01	20_Onyata_d'Ramsha/Denha/08_Week_08/01_Monday.txt	6b1de949-0d44-40e7-9ff3-978335bfb8bd
+20/Denha/08/01a	20_Onyata_d'Ramsha/Denha/08_Week_08/01a_Monday.txt	27ee9a1d-643e-4d39-a821-65e76d677ad0
+20/Denha/08/02	20_Onyata_d'Ramsha/Denha/08_Week_08/02_Tuesday.txt	14b4fe16-0f80-4bf5-9633-43e4879d20a3 013f2c62-e5d0-466d-bf60-9c1be8b6efdb
+20/Denha/08/04	20_Onyata_d'Ramsha/Denha/08_Week_08/04_Thursday.txt	209768ad-4f04-45d4-abbe-1f8a8f85e272 6244a2b7-c83b-47d8-a52c-f954654615f1
+20/Denha/08/06	20_Onyata_d'Ramsha/Denha/08_Week_08/06_Saturday.txt	adad1ab0-42b6-4fc0-9c28-50119681a15a aed013d9-bf0d-47ac-bab1-38cf7b764ea6
+20/EliYah-Sleewa/01/01	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/01_Monday.txt	3721d2cb-390b-4ec3-b7c1-907675c9bb05
+20/EliYah-Sleewa/01/01a	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/01a_Monday.txt	d15f0c45-0828-45e1-8e4e-dd93f7e6631f
+20/EliYah-Sleewa/01/02	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/02_Tuesday.txt	74700fc2-9701-471e-8c90-b0957f49087a
+20/EliYah-Sleewa/01/02a	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/02a_Tuesday.txt	7684b83c-eaa0-42ea-a828-a6e9aa36b119
+20/EliYah-Sleewa/01/04	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/04_Thursday.txt	221a7ff7-2b23-4980-9e88-178432e08726
+20/EliYah-Sleewa/01/04a	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/04a_Thursday.txt	05951c30-e5fb-451e-994c-0382d54be0d6
+20/EliYah-Sleewa/01/06	20_Onyata_d'Ramsha/EliYah Sleewa/01_Week_01/06_Saturday.txt	29b4820f-59c6-4b3f-bde8-5fc8fc74f19e b67b120a-ddd3-4ec9-b37a-e408e215a592
+20/EliYah-Sleewa/02/01	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/01_Monday.txt	8e94c213-2de4-4d7a-ac73-5d422bb61fde
+20/EliYah-Sleewa/02/01a	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/01a_Monday.txt	92722ee5-0b28-4b96-b3c2-7140c0dd6eac
+20/EliYah-Sleewa/02/02	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/02_Tuesday.txt	e4b4ffff-0e95-4bd7-91f7-e11763425b33 3421fbc2-8459-4284-a824-664c247ebb75
+20/EliYah-Sleewa/02/04	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/04_Thursday.txt	ba0a19c1-7ccc-459f-badb-2d26dadc1ba4 213f2eb3-ecf3-41aa-b5e0-6c5111988469
+20/EliYah-Sleewa/02/05	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/05_Friday.txt	c61c8036-e19d-4600-b72f-8f9683eccd1d e7eeb535-9a7a-4d29-aed2-ec796f308b23
+20/EliYah-Sleewa/02/06	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/06_Saturday.txt	0fef98c5-d9d6-4607-b68f-6573c43df8d9
+20/EliYah-Sleewa/02/06a	20_Onyata_d'Ramsha/EliYah Sleewa/02_Week_02/06a_Saturday.txt	947e4dc6-412f-4ced-aac9-2bff724fee47
+20/EliYah-Sleewa/03/01	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/01_Monday.txt	a028439e-1f89-42bc-9449-0814c58fe227
+20/EliYah-Sleewa/03/01a	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/01a_Monday.txt	96887f85-4fb0-4211-9e60-106199709f2b
+20/EliYah-Sleewa/03/02	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/02_Tuesday.txt	19895984-109b-4603-879e-e5f80af6ecab 58386c56-21e0-4254-86fb-e327b4946c81
+20/EliYah-Sleewa/03/04	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/04_Thursday.txt	a936faeb-1a7a-4bb4-9a9a-1dfa1c1e04ef
+20/EliYah-Sleewa/03/04a	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/04a_Thursday.txt	5ef7cf37-369f-4509-8294-d126c35a1a6d
+20/EliYah-Sleewa/03/05	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/05_Friday.txt	dd6df026-2266-4487-9f2e-4e9322f93430
+20/EliYah-Sleewa/03/05a	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/05a_Friday.txt	1f08bfe2-0ea0-4464-ae6a-2af80e2da33e
+20/EliYah-Sleewa/03/06	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/06_Saturday.txt	8f655cff-10d1-41b5-ae80-5f793fd69e7d
+20/EliYah-Sleewa/03/06a	20_Onyata_d'Ramsha/EliYah Sleewa/03_Week_03/06a_Saturday.txt	076068c9-10a9-422d-bf37-a48acb900883
+20/EliYah-Sleewa/04/01	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/01_Monday.txt	71c62d63-6c89-4721-9695-1cbb7e2ea627
+20/EliYah-Sleewa/04/01a	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/01a_Monday.txt	abf35bcb-28f6-44ce-955a-6294d0c128bc
+20/EliYah-Sleewa/04/02	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/02_Tuesday.txt	02d62608-d9ef-4c31-a7b0-4a6590a34db2
+20/EliYah-Sleewa/04/02a	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/02a_Tuesday.txt	8fd17e22-7162-4579-a857-e0fe11856869
+20/EliYah-Sleewa/04/04	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/04_Thursday.txt	ba2b4172-8898-4e4d-bde4-b3af6ddd1a7c
+20/EliYah-Sleewa/04/04a	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/04a_Thursday.txt	4f96957a-6fb8-4f5b-b4a1-b9b79086b2b9
+20/EliYah-Sleewa/04/05	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/05_Friday.txt	0b415a94-087e-4fd3-8710-25c250e6c81a
+20/EliYah-Sleewa/04/05a	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/05a_Friday.txt	66322059-9cc1-45ab-a694-894d89a41638
+20/EliYah-Sleewa/04/06	20_Onyata_d'Ramsha/EliYah Sleewa/04_Week_04/06_Saturday.txt	5bce7263-5e93-418b-a5e2-ee8ae8cec3a9 f984cf5d-5939-4f13-865c-af01fe81c9f0
+20/EliYah-Sleewa/05/01	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/01_Monday.txt	a324d2fa-446b-479c-9674-bff08eda46f4
+20/EliYah-Sleewa/05/01a	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/01a_Monday.txt	8ab3c443-c69b-4561-8daa-5d88e8322d7d
+20/EliYah-Sleewa/05/02	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/02_Tuesday.txt	611efb8d-0eee-453e-a184-3a17958a7212
+20/EliYah-Sleewa/05/02a	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/02a_Tuesday.txt	bc74d51b-4f0c-4c55-a6fb-2385ac9affc7
+20/EliYah-Sleewa/05/04	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/04_Thursday.txt	e928bb55-522d-4a16-8963-1e7ffa3b5b19
+20/EliYah-Sleewa/05/04a	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/04a_Thursday.txt	eec5f526-be3f-4c19-9b0e-d8013c46b0c0
+20/EliYah-Sleewa/05/05	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/05_Friday.txt	a5c36227-8bef-411c-8e19-590ad94713f8 67e62f75-d4c8-4cbb-b41b-e6f4349ddaf7
+20/EliYah-Sleewa/05/06	20_Onyata_d'Ramsha/EliYah Sleewa/05_Week_05/06_Saturday.txt	325601e4-a3aa-4271-b334-a8a713a21de2 6898daa7-99f9-4ea6-86cb-4b635efad884
+20/EliYah-Sleewa/06/01	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/01_Monday.txt	fef098ca-cf55-4a79-b0c1-454f6086e225
+20/EliYah-Sleewa/06/01a	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/01a_Monday.txt	67c1b795-7db2-4774-8482-2d789292d16f
+20/EliYah-Sleewa/06/02	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/02_Tuesday.txt	7818f17b-a1cb-445c-962a-15a225da67fb 7db54189-3573-46bd-94f3-4e2bf4561a53
+20/EliYah-Sleewa/06/04	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/04_Thursday.txt	2c1f8af5-8b33-4704-8f7c-88d4a8f062c4
+20/EliYah-Sleewa/06/05	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/05_Friday.txt	100f1b32-977e-44f5-ad79-df81c3717791
+20/EliYah-Sleewa/06/05a	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/05a_Friday.txt	d06951fc-b8ff-44a5-a63d-0bc57a26895b
+20/EliYah-Sleewa/06/06	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/06_Saturday.txt	098ec8d0-4c48-486e-a9c1-7cf2160612b4
+20/EliYah-Sleewa/06/06a	20_Onyata_d'Ramsha/EliYah Sleewa/06_Week_06/06a_Saturday.txt	3dea196e-01c2-4e7a-98ff-0f780a04a63f
+20/EliYah-Sleewa/07/01	20_Onyata_d'Ramsha/EliYah Sleewa/07_Week_07/01_Monday.txt	6c1ee3b4-fa77-4910-b3fa-93e898c46cd4
+20/EliYah-Sleewa/07/01a	20_Onyata_d'Ramsha/EliYah Sleewa/07_Week_07/01a_Monday.txt	e055f3f6-e55d-43ae-8d58-b91328a8c580
+20/EliYah-Sleewa/07/02	20_Onyata_d'Ramsha/EliYah Sleewa/07_Week_07/02_Tuesday.txt	908924b9-4a84-4393-828f-451f310651c5 723e2007-9ba4-4c50-9221-274f1e1bd864
+20/EliYah-Sleewa/07/04	20_Onyata_d'Ramsha/EliYah Sleewa/07_Week_07/04_Thursday.txt	75a6a325-0feb-42c9-a415-4871f05f1bfc 622f7ff9-7733-4c35-b8b6-75fded97658d
+20/EliYah-Sleewa/07/06	20_Onyata_d'Ramsha/EliYah Sleewa/07_Week_07/06_Saturday.txt	0496f338-688b-42b2-a04f-76713b4c723f
+20/EliYah-Sleewa/07/06a	20_Onyata_d'Ramsha/EliYah Sleewa/07_Week_07/06a_Saturday.txt	a72211f7-edc4-486c-b1f1-e930c1b88e48
+20/Kaitha/01/01	20_Onyata_d'Ramsha/Kaitha/01_Week_01/01_Monday.txt	75da7ebf-1298-4892-b592-8d188e6b26c5 299a2604-a2a0-40b4-b67d-b52f9ba041a0 c0ab67fc-daa3-4443-a212-d2bbd2125349
+20/Kaitha/01/02	20_Onyata_d'Ramsha/Kaitha/01_Week_01/02_Tuesday.txt	1263c814-40d0-4ec1-90f6-b7f5aabcf383
+20/Kaitha/01/02a	20_Onyata_d'Ramsha/Kaitha/01_Week_01/02a_Tuesday.txt	492e6727-bd4d-4760-8fbe-99dcdf28315f
+20/Kaitha/01/02b	20_Onyata_d'Ramsha/Kaitha/01_Week_01/02b_Tuesday.txt	9ede6847-2d0c-4dcf-86ee-6c030c93b0c2
+20/Kaitha/01/04	20_Onyata_d'Ramsha/Kaitha/01_Week_01/04_Thursday.txt	8f509e30-b9ee-4b1c-b49a-60bea7b40e4f
+20/Kaitha/01/04a	20_Onyata_d'Ramsha/Kaitha/01_Week_01/04a_Thursday.txt	3a257022-f7fb-4da2-beb2-315fb887a0da e416d6d7-d879-4f93-9ebb-1bfd7181e7a1
+20/Kaitha/01/06	20_Onyata_d'Ramsha/Kaitha/01_Week_01/06_Saturday.txt	4d132980-2c4a-4657-9356-ac8ec7a7a896
+20/Kaitha/01/06a	20_Onyata_d'Ramsha/Kaitha/01_Week_01/06a_Saturday.txt	218b1011-145f-46a2-bd21-528514ba1a7c 54c39477-4a76-42e6-a3c2-bbb2b0cab927
+20/Kaitha/02/01	20_Onyata_d'Ramsha/Kaitha/02_Week_02/01_Monday.txt	4b1f8fad-d398-40a9-90f3-3ea191bf6c3e
+20/Kaitha/02/01a	20_Onyata_d'Ramsha/Kaitha/02_Week_02/01a_Monday.txt	71c5cbef-ad0d-45c3-adf2-7f47c37ef6c5
+20/Kaitha/02/02	20_Onyata_d'Ramsha/Kaitha/02_Week_02/02_Tuesday.txt	a399795c-515a-4749-a90f-37d5916f0a0a
+20/Kaitha/02/02a	20_Onyata_d'Ramsha/Kaitha/02_Week_02/02a_Tuesday.txt	24ca24a0-4e83-4f42-b5e5-c33fc729cd80
+20/Kaitha/02/04	20_Onyata_d'Ramsha/Kaitha/02_Week_02/04_Thursday.txt	228156e9-7768-4255-ac6f-570bfa3635c6
+20/Kaitha/02/04a	20_Onyata_d'Ramsha/Kaitha/02_Week_02/04a_Thursday.txt	c8ba903a-c6ba-4f18-b57e-1b624fe26dee
+20/Kaitha/02/06	20_Onyata_d'Ramsha/Kaitha/02_Week_02/06_Saturday.txt	b4ef0f85-5b17-48a8-89c8-1bca8d79378d
+20/Kaitha/02/06a	20_Onyata_d'Ramsha/Kaitha/02_Week_02/06a_Saturday.txt	6ec4bdff-2a5c-475a-a89e-ccf4000eac91
+20/Kaitha/03/01	20_Onyata_d'Ramsha/Kaitha/03_Week_03/01_Monday.txt	8bf03ab4-b8f5-45ad-897b-8ea08258fac2
+20/Kaitha/03/01a	20_Onyata_d'Ramsha/Kaitha/03_Week_03/01a_Monday.txt	db4a829d-75b6-4f81-8a9b-782b25f8a850
+20/Kaitha/03/02	20_Onyata_d'Ramsha/Kaitha/03_Week_03/02_Tuesday.txt	0e9984cf-b229-4296-9c4f-98637bb062c8
+20/Kaitha/03/02a	20_Onyata_d'Ramsha/Kaitha/03_Week_03/02a_Tuesday.txt	c33577f8-d7f7-4b37-aec7-008ce8fe88ba
+20/Kaitha/03/04	20_Onyata_d'Ramsha/Kaitha/03_Week_03/04_Thursday.txt	432b7ab6-0042-4c2c-9e9a-ee93611538b1
+20/Kaitha/03/04a	20_Onyata_d'Ramsha/Kaitha/03_Week_03/04a_Thursday.txt	5bb9e558-1451-44d5-8f33-7fa30e3bdf81
+20/Kaitha/03/05	20_Onyata_d'Ramsha/Kaitha/03_Week_03/05_Friday.txt	68fe03e0-b92e-4d0c-9cbc-45deb39207f0
+20/Kaitha/03/05a	20_Onyata_d'Ramsha/Kaitha/03_Week_03/05a_Friday.txt	68526a71-8c89-4994-bda4-d35e6b31a405
+20/Kaitha/03/06	20_Onyata_d'Ramsha/Kaitha/03_Week_03/06_Saturday.txt	40c79976-6b1f-4383-a79f-55824f661797
+20/Kaitha/03/06a	20_Onyata_d'Ramsha/Kaitha/03_Week_03/06a_Saturday.txt	c858be8d-2ab4-4cbf-900d-51498625cfb8
+20/Kaitha/04/01	20_Onyata_d'Ramsha/Kaitha/04_Week_04/01_Monday.txt	eaed17ab-ef0f-4491-a764-90e722745de5
+20/Kaitha/04/01a	20_Onyata_d'Ramsha/Kaitha/04_Week_04/01a_Monday.txt	af048ffc-b295-4352-b990-298c2e116da3
+20/Kaitha/04/02	20_Onyata_d'Ramsha/Kaitha/04_Week_04/02_Tuesday.txt	900ef943-3a06-48b8-9214-ec922dd50146
+20/Kaitha/04/02a	20_Onyata_d'Ramsha/Kaitha/04_Week_04/02a_Tuesday.txt	8d56f16a-8f4e-4c5c-9641-16bea8e555df
+20/Kaitha/04/04	20_Onyata_d'Ramsha/Kaitha/04_Week_04/04_Thursday.txt	3df9f450-fe28-48e6-9fc2-f6fc3bab8c86
+20/Kaitha/04/04a	20_Onyata_d'Ramsha/Kaitha/04_Week_04/04a_Thursday.txt	388224e2-2f42-4132-971c-06b8797a1057
+20/Kaitha/04/05	20_Onyata_d'Ramsha/Kaitha/04_Week_04/05_Friday.txt	a3c05bc0-abcf-44f8-bf80-ad71ff9ee952
+20/Kaitha/04/05a	20_Onyata_d'Ramsha/Kaitha/04_Week_04/05a_Friday.txt	ce6fdd31-ebc3-46e0-969c-e68cbff27b3f
+20/Kaitha/04/06	20_Onyata_d'Ramsha/Kaitha/04_Week_04/06_Saturday.txt	77120cde-0635-46c8-8dce-71585b10ebaa
+20/Kaitha/04/06a	20_Onyata_d'Ramsha/Kaitha/04_Week_04/06a_Saturday.txt	9e4039a3-b4b9-45b1-b096-56503b5d83fb
+20/Kaitha/05/01	20_Onyata_d'Ramsha/Kaitha/05_Week_05/01_Monday.txt	6fc0e163-8ee9-4dc2-9305-e71296f140d4
+20/Kaitha/05/01a	20_Onyata_d'Ramsha/Kaitha/05_Week_05/01a_Monday.txt	b49b1138-7452-4eb7-bf8f-97878d3954f4
+20/Kaitha/05/02	20_Onyata_d'Ramsha/Kaitha/05_Week_05/02_Tuesday.txt	e035fe26-d978-4dda-899b-6ceb7452b88d
+20/Kaitha/05/02a	20_Onyata_d'Ramsha/Kaitha/05_Week_05/02a_Tuesday.txt	e6507008-aa33-4d4a-824c-85ade378327b
+20/Kaitha/05/04	20_Onyata_d'Ramsha/Kaitha/05_Week_05/04_Thursday.txt	af7a99de-541d-4602-9d79-e4110603db10 4b87bd25-6ea2-47a0-96d7-05de8bc9a371
+20/Kaitha/05/06	20_Onyata_d'Ramsha/Kaitha/05_Week_05/06_Saturday.txt	2931f61f-c980-4474-bcad-650d300f6c36 e9b581d9-492a-41ac-b952-adf76ccc9793
+20/Kaitha/06/01	20_Onyata_d'Ramsha/Kaitha/06_Week_06/01_Monday.txt	904e1c56-b857-4d8c-967f-475d848f8f24
+20/Kaitha/06/01a	20_Onyata_d'Ramsha/Kaitha/06_Week_06/01a_Monday.txt	e5926682-9163-45dd-af67-d332909986e1
+20/Kaitha/06/02	20_Onyata_d'Ramsha/Kaitha/06_Week_06/02_Tuesday.txt	58b40e4d-3ea6-4c7f-a258-b01a78dc49dd e184893e-e019-409d-9914-82a7545696e4
+20/Kaitha/06/04	20_Onyata_d'Ramsha/Kaitha/06_Week_06/04_Thursday.txt	aa79e391-4914-4a75-8c3f-6fcf3daae4ee
+20/Kaitha/06/04a	20_Onyata_d'Ramsha/Kaitha/06_Week_06/04a_Thursday.txt	7904b410-164e-4bc2-be2f-85a8c634bb72
+20/Kaitha/06/06	20_Onyata_d'Ramsha/Kaitha/06_Week_06/06_Saturday.txt	63108d7c-d99b-4f93-958c-7c45d552a7dd 39505b80-a2d9-4028-88bb-5ff34086fb8c
+20/Kaitha/07/01	20_Onyata_d'Ramsha/Kaitha/07_Week_07/01_Monday.txt	13c69bc9-6608-4c66-9881-5b8ff82e8b0f
+20/Kaitha/07/01a	20_Onyata_d'Ramsha/Kaitha/07_Week_07/01a_Monday.txt	721938f4-979b-42ac-aa1b-5b68c8828382
+20/Kaitha/07/02	20_Onyata_d'Ramsha/Kaitha/07_Week_07/02_Tuesday.txt	cea34dc9-27b8-4f41-97df-bb245a132ed5 1e1ee268-f27c-49da-a730-c1a45faf88d0
+20/Kaitha/07/04	20_Onyata_d'Ramsha/Kaitha/07_Week_07/04_Thursday.txt	7a677f31-72c8-4c71-a60d-e62672a0befc 343e2cc1-31c5-4395-90c3-0d7dfede44a9
+20/Kaitha/07/06	20_Onyata_d'Ramsha/Kaitha/07_Week_07/06_Saturday.txt	5cc99652-584e-4abf-a1ff-84fef9edd703
+20/Kaitha/07/06a	20_Onyata_d'Ramsha/Kaitha/07_Week_07/06a_Saturday.txt	acab3a5a-7335-47b9-9a24-0954b162cbff
+20/Mushe/01/01	20_Onyata_d'Ramsha/Moses/01_Week_01/01_Monday.txt	1579e37f-700e-4117-a9cf-b0c249d0b39a
+20/Mushe/01/01a	20_Onyata_d'Ramsha/Moses/01_Week_01/01a_Monday.txt	a50c5a2c-aa4d-4027-9ea8-7f009c975166
+20/Mushe/01/02	20_Onyata_d'Ramsha/Moses/01_Week_01/02_Tuesday.txt	12dbf825-a002-49ba-8ffc-8f8af19ea720
+20/Mushe/01/02a	20_Onyata_d'Ramsha/Moses/01_Week_01/02a_Tuesday.txt	dd611dc4-5ffd-48ca-8dd8-23bc319f617b
+20/Mushe/01/04a	20_Onyata_d'Ramsha/Moses/01_Week_01/04a_Thursday.txt	8304a217-671a-4bc4-bd2a-757aa0d5fb92
+20/Mushe/01/05	20_Onyata_d'Ramsha/Moses/01_Week_01/05_Friday.txt	300e8748-71b5-4ed3-8bbc-fb5d0e86471b
+20/Mushe/01/05a	20_Onyata_d'Ramsha/Moses/01_Week_01/05a_Friday.txt	479830f1-0df3-4396-b49e-6104168b9ccc
+20/Mushe/01/06	20_Onyata_d'Ramsha/Moses/01_Week_01/06_Saturday.txt	e2fb126b-b297-4e77-a175-a1cce2a76c54 d84c7b32-5d0c-40c0-a8ae-b7a8f24eab6d
+20/Mushe/02/01	20_Onyata_d'Ramsha/Moses/02_Week_02/01_Monday.txt	6b136a47-8c8e-4c3b-9f6f-784c4ad2b832
+20/Mushe/02/01a	20_Onyata_d'Ramsha/Moses/02_Week_02/01a_Monday.txt	42d98951-e5fc-4280-89c3-478a953b6a31
+20/Mushe/02/02	20_Onyata_d'Ramsha/Moses/02_Week_02/02_Tuesday.txt	b7a130d7-f3a6-4076-aa3e-2d96e46fde4b
+20/Mushe/02/02a	20_Onyata_d'Ramsha/Moses/02_Week_02/02a_Tuesday.txt	8bb8a7a3-85c9-4d2c-97d9-46d60f905403
+20/Mushe/02/04	20_Onyata_d'Ramsha/Moses/02_Week_02/04_Thursday.txt	2d18dacc-821f-42fe-942f-c2f154229d90 bce78da6-4e02-4bfe-bd81-fdbb9b468fea
+20/Mushe/02/05	20_Onyata_d'Ramsha/Moses/02_Week_02/05_Friday.txt	6ef0bd96-0b67-496d-8083-25b6bce0df7f
+20/Mushe/02/05a	20_Onyata_d'Ramsha/Moses/02_Week_02/05a_Friday.txt	e5eb2e1d-5dcb-42a3-9579-784cec43955d
+20/Mushe/02/06	20_Onyata_d'Ramsha/Moses/02_Week_02/06_Saturday.txt	cbb74a96-15e9-41cf-9e15-f05d30bab7e2 4fe987ce-fb1a-4276-a9ce-31dfba2e0c5b
+20/Mushe/03/01	20_Onyata_d'Ramsha/Moses/03_Week_03/01_Monday.txt	35969945-879f-4500-8d4a-d830966043c2
+20/Mushe/03/01a	20_Onyata_d'Ramsha/Moses/03_Week_03/01a_Monday.txt	4f9debb4-420a-4400-aedf-a989ed388cee
+20/Mushe/03/02	20_Onyata_d'Ramsha/Moses/03_Week_03/02_Tuesday.txt	99d462a4-3294-4790-9564-67a298b9969d
+20/Mushe/03/02a	20_Onyata_d'Ramsha/Moses/03_Week_03/02a_Tuesday.txt	6cce3786-493c-4394-8aed-773f8d48f99f
+20/Mushe/03/04	20_Onyata_d'Ramsha/Moses/03_Week_03/04_Thursday.txt	f4e7d6f0-37d7-46bc-a4de-d2b8503e73cd
+20/Mushe/03/04a	20_Onyata_d'Ramsha/Moses/03_Week_03/04a_Thursday.txt	244e3203-292b-4ba7-a481-029178c10ad4
+20/Mushe/03/05	20_Onyata_d'Ramsha/Moses/03_Week_03/05_Friday.txt	b61cb2ba-74db-48ec-a535-92f554894f8f
+20/Mushe/03/05a	20_Onyata_d'Ramsha/Moses/03_Week_03/05a_Friday.txt	7938397d-a4c5-490f-9b51-99cf0aa66657
+20/Mushe/03/06	20_Onyata_d'Ramsha/Moses/03_Week_03/06_Saturday.txt	ab79acb2-fc8c-45ef-bec6-9a4b35dae8a0 685f865d-eb29-47bc-a4df-587f39f4b7b7
+20/Mushe/04/01	20_Onyata_d'Ramsha/Moses/04_Week_04/01_Monday.txt	74fc8122-2ef7-4eab-bd2e-198c85295fcf
+20/Mushe/04/01a	20_Onyata_d'Ramsha/Moses/04_Week_04/01a_Monday.txt	a17929ec-c253-4bd2-91ab-4ad2ece7e452
+20/Mushe/04/02	20_Onyata_d'Ramsha/Moses/04_Week_04/02_Tuesday.txt	1388d52a-e4ba-4634-b9ea-3563cd4e1851
+20/Mushe/04/02a	20_Onyata_d'Ramsha/Moses/04_Week_04/02a_Tuesday.txt	19c39f2f-2121-4278-9edd-6c09fb2a91df
+20/Mushe/04/04	20_Onyata_d'Ramsha/Moses/04_Week_04/04_Thursday.txt	2dbc5a47-75c0-4b87-a8b8-684274566579
+20/Mushe/04/04a	20_Onyata_d'Ramsha/Moses/04_Week_04/04a_Thursday.txt	de175b14-b140-41c6-86f2-8917d3b7c719
+20/Mushe/04/05	20_Onyata_d'Ramsha/Moses/04_Week_04/05_Friday.txt	851ee1ed-0910-4bc6-822c-c6f9e31c2c9f
+20/Mushe/04/05a	20_Onyata_d'Ramsha/Moses/04_Week_04/05a_Friday.txt	f9695ba2-aaaa-44fe-82c9-e451fd5e6ee6
+20/Mushe/04/06	20_Onyata_d'Ramsha/Moses/04_Week_04/06_Saturday.txt	653f69ff-8f56-417e-9d35-d7d995581183 3652e9b8-1311-4398-85c7-48dde35fca8a
+20/Resurrection/02/01	20_Onyata_d'Ramsha/Resurrection/02_Week_02/01_Monday.txt	e579ef1c-5413-4bcb-ac3e-79798de7d940
+20/Resurrection/02/01a	20_Onyata_d'Ramsha/Resurrection/02_Week_02/01a_Monday.txt	a52b22cd-8c3f-49aa-8907-ef01cbecbfb6
+20/Resurrection/02/02	20_Onyata_d'Ramsha/Resurrection/02_Week_02/02_Tuesday.txt	58468e8d-7f7f-46d7-9bed-9edb141fbea6
+20/Resurrection/02/02a	20_Onyata_d'Ramsha/Resurrection/02_Week_02/02a_Tuesday.txt	457ec467-61f9-4b6b-aadd-1b3a07320b35
+20/Resurrection/02/04	20_Onyata_d'Ramsha/Resurrection/02_Week_02/04_Thursday.txt	2c8b9ec8-84c8-442a-b64e-9dfd8df05ee4
+20/Resurrection/02/04a	20_Onyata_d'Ramsha/Resurrection/02_Week_02/04a_Thursday.txt	e5a61696-0ccd-4e41-8b4d-6b671334924a
+20/Resurrection/02/05	20_Onyata_d'Ramsha/Resurrection/02_Week_02/05_Friday.txt	d2f54178-a132-4698-a8af-5baf8ca2575c
+20/Resurrection/02/05a	20_Onyata_d'Ramsha/Resurrection/02_Week_02/05a_Friday.txt	b257ca71-754d-4f37-91d5-c587779774ea
+20/Resurrection/02/06	20_Onyata_d'Ramsha/Resurrection/02_Week_02/06_Saturday.txt	dc80bcbd-6438-4eea-8c9b-a87389762c29 4c94f7bb-8a8c-4ff5-b8e3-72026efb02d9
+20/Resurrection/03/01	20_Onyata_d'Ramsha/Resurrection/03_Week_03/01_Monday.txt	c9414e4d-4e34-4694-95c4-cf5fbaad8484
+20/Resurrection/03/01a	20_Onyata_d'Ramsha/Resurrection/03_Week_03/01a_Monday.txt	217462c2-9870-485f-a746-24037d9419ad
+20/Resurrection/03/02	20_Onyata_d'Ramsha/Resurrection/03_Week_03/02_Tuesday.txt	4605350d-b1c6-4d9f-a2a8-f72e8ade56b5
+20/Resurrection/03/02a	20_Onyata_d'Ramsha/Resurrection/03_Week_03/02a_Tuesday.txt	9404b412-d6fb-48d3-881c-8e2985fabf86
+20/Resurrection/03/04	20_Onyata_d'Ramsha/Resurrection/03_Week_03/04_Thursday.txt	bb9546a0-32c8-4884-922b-2e7538812f81
+20/Resurrection/03/04a	20_Onyata_d'Ramsha/Resurrection/03_Week_03/04a_Thursday.txt	afe7cb71-072b-4030-a7e3-99311c79252c
+20/Resurrection/03/05	20_Onyata_d'Ramsha/Resurrection/03_Week_03/05_Friday.txt	23c4872e-860c-453e-be92-e3a9004f36d2
+20/Resurrection/03/05a	20_Onyata_d'Ramsha/Resurrection/03_Week_03/05a_Friday.txt	19b10770-a66f-4fb7-a179-ccd0488c4b17
+20/Resurrection/03/06	20_Onyata_d'Ramsha/Resurrection/03_Week_03/06_Saturday.txt	dd0d566a-7aba-4727-add2-0c71fd8b0e24
+20/Resurrection/03/06a	20_Onyata_d'Ramsha/Resurrection/03_Week_03/06a_Saturday.txt	ca189e12-1f59-4a25-9aac-d424868519e1
+20/Resurrection/04/01	20_Onyata_d'Ramsha/Resurrection/04_Week_04/01_Monday.txt	62267e77-c80c-4f78-bc1d-55808b56ae74
+20/Resurrection/04/01a	20_Onyata_d'Ramsha/Resurrection/04_Week_04/01a_Monday.txt	ec620fc6-bf12-4b1f-8e7e-09f0ad45b363
+20/Resurrection/04/02	20_Onyata_d'Ramsha/Resurrection/04_Week_04/02_Tuesday.txt	f8c2994d-fe95-44b6-a275-d9df39d74399
+20/Resurrection/04/02a	20_Onyata_d'Ramsha/Resurrection/04_Week_04/02a_Tuesday.txt	c3712833-b679-49fd-9ca3-ba56018b5bd6
+20/Resurrection/04/04	20_Onyata_d'Ramsha/Resurrection/04_Week_04/04_Thursday.txt	43af69fc-7c0d-4216-bd11-d72bde672598 06c1b5f5-69bd-4217-bc35-8ec911b807c7
+20/Resurrection/04/05	20_Onyata_d'Ramsha/Resurrection/04_Week_04/05_Friday.txt	7d667752-e2c4-46be-b43a-dbb4e09945e2
+20/Resurrection/04/05a	20_Onyata_d'Ramsha/Resurrection/04_Week_04/05a_Friday.txt	7f5188dc-8ddf-43bd-bc99-6965a36a5dbe
+20/Resurrection/04/06	20_Onyata_d'Ramsha/Resurrection/04_Week_04/06_Saturday.txt	e60e48d1-f8ec-4f73-8540-29b2931ec9c9
+20/Resurrection/04/06a	20_Onyata_d'Ramsha/Resurrection/04_Week_04/06a_Saturday.txt	2dc22c94-1977-4e5c-940e-b1b38681a9e6
+20/Resurrection/05/01	20_Onyata_d'Ramsha/Resurrection/05_Week_05/01_Monday.txt	39310185-4de9-4be5-b152-df456d42030e
+20/Resurrection/05/01a	20_Onyata_d'Ramsha/Resurrection/05_Week_05/01a_Monday.txt	3e1d49a8-1c33-4db1-af57-1f96acdea648
+20/Resurrection/05/02	20_Onyata_d'Ramsha/Resurrection/05_Week_05/02_Tuesday.txt	4dde7942-0bca-4149-a7cc-617de1887638
+20/Resurrection/05/02a	20_Onyata_d'Ramsha/Resurrection/05_Week_05/02a_Tuesday.txt	caa5e10d-5d9d-45ff-bdce-d6ec40d3c409
+20/Resurrection/05/04	20_Onyata_d'Ramsha/Resurrection/05_Week_05/04_Thursday.txt	93df5ece-bc93-4678-ad24-47e3687430d2
+20/Resurrection/05/04a	20_Onyata_d'Ramsha/Resurrection/05_Week_05/04a_Thursday.txt	4c598590-f0e7-46b3-8c93-b6dd82b5026a
+20/Resurrection/05/05	20_Onyata_d'Ramsha/Resurrection/05_Week_05/05_Friday.txt	6b364442-4952-4fc6-b3be-38173f8c8bca
+20/Resurrection/05/05a	20_Onyata_d'Ramsha/Resurrection/05_Week_05/05a_Friday.txt	0d2d8fd1-53ab-44b5-8a98-28fdc1168fd5
+20/Resurrection/05/06	20_Onyata_d'Ramsha/Resurrection/05_Week_05/06_Saturday.txt	7abdcfd0-b495-44e5-a08b-6539bde02efb
+20/Resurrection/05/06a	20_Onyata_d'Ramsha/Resurrection/05_Week_05/06a_Saturday.txt	f58b80ad-8bce-4c9f-b6e7-d14f18784cf7
+20/Resurrection/06/01	20_Onyata_d'Ramsha/Resurrection/06_Week_06/01_Monday.txt	8e724877-2680-4d2b-a62f-bccfa5250fec
+20/Resurrection/06/01a	20_Onyata_d'Ramsha/Resurrection/06_Week_06/01a_Monday.txt	312c8e85-d161-4290-ad25-8fdc77f01380
+20/Resurrection/06/02	20_Onyata_d'Ramsha/Resurrection/06_Week_06/02_Tuesday.txt	88a40a36-cc26-4252-8bd5-bf74f687953b d1fb1a68-6fba-4976-8ab7-160d885e5bfe
+20/Resurrection/06/05	20_Onyata_d'Ramsha/Resurrection/06_Week_06/05_Friday.txt	f8777f37-c444-4b19-be2a-6df2128147a6
+20/Resurrection/06/05a	20_Onyata_d'Ramsha/Resurrection/06_Week_06/05a_Friday.txt	ad1b5299-0331-46a6-a295-b5d2b4cdd3a1
+20/Resurrection/06/06	20_Onyata_d'Ramsha/Resurrection/06_Week_06/06_Saturday.txt	9b032329-3c6a-4368-b2b7-aa4704c2e703
+20/Resurrection/06/06a	20_Onyata_d'Ramsha/Resurrection/06_Week_06/06a_Saturday.txt	a032aa98-5abb-4416-800e-5e87031099bc
+20/Resurrection/07/01	20_Onyata_d'Ramsha/Resurrection/07_Week_07/01_Monday.txt	12279db3-27da-4f42-8694-71b97b0072c2
+20/Resurrection/07/01a	20_Onyata_d'Ramsha/Resurrection/07_Week_07/01a_Monday.txt	357b5752-d90a-4132-97c9-ad275ba305a6
+20/Resurrection/07/02	20_Onyata_d'Ramsha/Resurrection/07_Week_07/02_Tuesday.txt	45e7ba71-2f8d-465a-b6c6-8180d442d574
+20/Resurrection/07/02a	20_Onyata_d'Ramsha/Resurrection/07_Week_07/02a_Tuesday.txt	647031bf-027d-4848-8771-b16b5315f9dd
+20/Resurrection/07/04	20_Onyata_d'Ramsha/Resurrection/07_Week_07/04_Thursday.txt	22434e7f-d41a-49de-886b-afcf5c055130
+20/Resurrection/07/04a	20_Onyata_d'Ramsha/Resurrection/07_Week_07/04a_Thursday.txt	21b30308-44c3-43e9-865c-55250abadfd5
+20/Resurrection/07/05	20_Onyata_d'Ramsha/Resurrection/07_Week_07/05_Friday.txt	39cf7d58-635c-4a2e-9861-00fad02b9625
+20/Resurrection/07/05a	20_Onyata_d'Ramsha/Resurrection/07_Week_07/05a_Friday.txt	8d44dc09-a2ff-4dcf-b384-060bd48533d2
+20/Resurrection/07/06	20_Onyata_d'Ramsha/Resurrection/07_Week_07/06_Saturday.txt	b5282856-b091-4a2b-bb3f-8fbf347f0344
+20/Resurrection/07/06a	20_Onyata_d'Ramsha/Resurrection/07_Week_07/06a_Saturday.txt	27757b5b-dc10-4cfc-80f0-f1992144f160
+21	21_Slotha_d'Wasar_Onitha_d'Ramsha.txt	1aa6359a-61f5-4b35-905f-9da7811e6127 1de78f38-0f25-4cc2-bf9f-5788391517c5 02ad8920-2a6d-4331-8581-2f633b5ee1e6
+21a	21a_Slotha_d'Wasar_Onitha_d'Ramsha.txt	651100fa-9353-4c4f-a775-980c1555b4b5 9729086f-aba3-42fa-98ec-c540e74c9525 d23e89ea-c638-42e5-b7d0-b50fce80a367
+22/01	22_Third_Shuraye/01_Former_Mondays.txt	02ad8920-2a6d-4331-8581-2f633b5ee1e6
+22/01a	22_Third_Shuraye/01a_Former_Mondays.txt	d23e89ea-c638-42e5-b7d0-b50fce80a367
+22/02	22_Third_Shuraye/02_Latter_Mondays.txt	cab3b3c6-589c-4de4-9fc5-4fc22b5b4556
+22/02a	22_Third_Shuraye/02a_Latter_Mondays.txt	52d761a2-27c6-4485-ad10-7c8ef14cb292
+22/03	22_Third_Shuraye/03_Former_Tuesdays.txt	3ef4f348-b5a3-434f-b250-fa1ff39775ea
+22/03a	22_Third_Shuraye/03a_Former_Tuesdays.txt	5406cc47-46ac-4c2a-89fa-7b31251bc702
+22/04	22_Third_Shuraye/04_Latter_Tuesdays.txt	f752c238-ac68-4e8f-a082-a0813b8b1fe4
+22/04a	22_Third_Shuraye/04a_Latter_Tuesdays.txt	37773297-9332-44fb-acd7-7ec69874f959
+22/05	22_Third_Shuraye/05_Former_Wednesdays.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+22/05a	22_Third_Shuraye/05a_Former_Wednesdays.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+22/06	22_Third_Shuraye/06_Latter_Wednesdays.txt	5e946a68-5a87-4517-8094-84033590e0de
+22/06a	22_Third_Shuraye/06a_Latter_Wednesdays.txt	8038f9c8-e68c-4f86-a6fb-ae8f3786db69
+22/07	22_Third_Shuraye/07_Former_Thursdays.txt	b80611cb-24bb-42f5-9033-790c1cba12a4
+22/07a	22_Third_Shuraye/07a_Former_Thursdays.txt	d562ec48-d532-4b96-af8d-91af7e8888fc
+22/08	22_Third_Shuraye/08_Latter_Thursdays.txt	9b81d2f6-aa09-4fbf-883a-db64849915b8
+22/08a	22_Third_Shuraye/08a_Latter_Thursdays.txt	c781e915-c8d5-4898-a96e-681d8bf2f9f8
+22/09	22_Third_Shuraye/09_First_Friday.txt	40687b03-d591-46b2-a7f0-109bc6344147
+22/09a	22_Third_Shuraye/09a_First_Friday.txt	7c77a392-be43-4564-92b7-2b28961bc337
+22/10	22_Third_Shuraye/10_Middle_Fridays.txt	1aa6359a-61f5-4b35-905f-9da7811e6127
+22/10a	22_Third_Shuraye/10a_Middle_Fridays.txt	651100fa-9353-4c4f-a775-980c1555b4b5
+22/11	22_Third_Shuraye/11_Last_Friday.txt	1909f2be-109b-4724-ba5e-cd22491b8435
+22/11a	22_Third_Shuraye/11a_Last_Friday.txt	e01e3119-be32-4328-9f38-dce92e62e3cf
+22/12	22_Third_Shuraye/12_Former_Saturdays.txt	aa61d892-b460-4c9c-bd4d-421721dd0aa5
+22/12a	22_Third_Shuraye/12a_Former_Saturdays.txt	e7f76181-33ce-470b-8428-4f737a04f53d
+22/13	22_Third_Shuraye/13_Latter_Saturdays.txt	8a61c0ef-f6c9-4907-a95e-a5ab406dfb5d
+22/13a	22_Third_Shuraye/13a_Latter_Saturdays.txt	63a80eff-9d0d-4249-8641-db9ad0585593
+23	23_Abun_d'b'Shmayya.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+23a	23a_Abun_d'b'Shmayya.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+24	24_Slotha_d'Abun_I.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+24a	24a_Slotha_d'Abun_I.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+25	25_Slotha_d'Abun_II.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+25a	25a_Slotha_d'Abun_II.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+26	26_Slawata_d'Udrana.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+26a	26a_Slawata_d'Udrana.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+27	27_d'Maryam.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+27a	27a_d'Maryam_d'Sleehe_d'Qadishe.txt	9729086f-aba3-42fa-98ec-c540e74c9525
+28	28_d'Sleehe.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+29	29_d'Qadishe.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+30	30_Huttame.txt	1de78f38-0f25-4cc2-bf9f-5788391517c5
+30a	30a_Huttame.txt	9729086f-aba3-42fa-98ec-c540e74c9525
