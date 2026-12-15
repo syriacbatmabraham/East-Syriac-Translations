@@ -1,0 +1,12 @@
+# Book of the Qale d’ʿUdrane: unaudited Syriac
+
+This folder follows Bedjan’s Qala order, with the unvaried opening setting under `Base` and numbered variations under `Shuhlapa NN`. A base assignment requires a positive match to the opening setting; a missing Shuhlapa label by itself is not enough. Qale d’Shahra is not included.
+
+The files are plain-text Lelya witnesses, not a new edition of the Book of the Qale. An Assyrian Lelya witness supplies the whole setting as appointed in that service; it is not a replacement for the Chaldean source of record. A shorter Chaldean occurrence is named `Selection` and kept separately. The Syriac, punctuation, rubrics, and line breaks are preserved from the identified digital witness; no canonical or audited status is implied.
+
+## Source references
+
+- Scraped from [Hudra.day](https://hudra.day/), [pinned public snapshot](https://github.com/gbinu42/hudra/tree/bdbe6d7ccdede9857aafe00790e1698ebd4ded2e). Each source UUID in `Hudra_Sources.tsv` identifies `data/prayers/<UUID>.json` in that snapshot. The TSV records the exact selected line range and file hash. Ferial line ranges refer to the staged raw text at [draft PR #44](https://github.com/syriacbatmabraham/East-Syriac-Translations/pull/44); the Sunday ranges refer to the decoded JSON `text` field.
+- Bedjan, *Breviarium Chaldaicum*, sets the collection order. [Qala 17, pp. 145*–147*](https://drive.google.com/file/d/1DVPNSHN3-9dHWGDZMMxjTxGPQvCszKIS/view#page=19) has a checked opening and ending, not a completed page audit.
+- [Fr. Lawrance Namato’s Darmo-based Qale index](https://namato.com/Content/Qaleh/MarAwa/QalehSort) was used to cross-check the paired opening psalm cue and hymn, not to supply the full text. [Matheus Achan’s Kaitha](https://www.syriac-treasury.work/post/b3419c1c-ab55-46c9-bbc8-1da1a2d19e79) and [Eliya](https://www.syriac-treasury.work/post/dc4e94a9-fcc9-4e8f-b9b8-3e710d47b11a) Propers locate Qala 2.5, 18.5, and 17 in particular offices.
+- Bedjan’s Qala 22 is a one-line entry at the foot of [p. 193*](https://drive.google.com/file/d/19S2aRghjEP7635Islz9MjX6cgRxzrAHP/view#page=46), not an extracted hymn.
