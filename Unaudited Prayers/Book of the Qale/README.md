@@ -12,3 +12,5 @@ The files are plain-text liturgical witnesses, not a new edition of the Book of 
 - Bedjan’s Qala 22 is a one-line entry at the foot of [p. 193*](https://drive.google.com/file/d/19S2aRghjEP7635Islz9MjX6cgRxzrAHP/view#page=46), not an extracted hymn.
 
 - Qala 5 / Shuhlapa 1 occurs in First Wednesday of the Great Fast: Assyrian Ramsha (explicit Qala rubric) and Chaldean Sutoraya (shorter selection). The limits were checked against [Bedjan, pp. 52*–53*](https://drive.google.com/file/d/18c5CTNyuL5fgB48knWmrI-Keq8AI1WY2/view#page=28) and the setting is indexed by [Hudra.day, Darmo p. 56](https://hudra.day/hymns/slothan-mar-tehwe).
+- Qala 24 / Shuhlapa 1: Mar Yohannan Lelya preserves an [expanded Assyrian witness and a Chaldean selection](Qala%2024/Shuhlapa%2001/README.md). Neither is labeled the complete printed text.
+- Qala 25 / Shuhlapa 1: [printed witnesses located](Qala%2025/Shuhlapa%2001/README.md); no matching office text found in the pinned scrape.
