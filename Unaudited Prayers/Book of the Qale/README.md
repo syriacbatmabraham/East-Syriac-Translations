@@ -14,6 +14,6 @@ The files are plain-text liturgical witnesses, not a new edition of the Book of 
 - Qala 5 / Shuhlapa 1 occurs in First Wednesday of the Great Fast: Assyrian Ramsha (explicit Qala rubric) and Chaldean Sutoraya (shorter selection). The limits were checked against [Bedjan, pp. 52*–53*](https://drive.google.com/file/d/18c5CTNyuL5fgB48knWmrI-Keq8AI1WY2/view#page=28) and the setting is indexed by [Hudra.day, Darmo p. 56](https://hudra.day/hymns/slothan-mar-tehwe).
 - Qala 24 / Shuhlapa 1: Mar Yohannan Lelya preserves an [expanded Assyrian witness and a Chaldean selection](Qala%2024/Shuhlapa%2001/README.md). Both match the Bedjan opening and ending cues; neither is labeled the complete collated print text.
 - Qala 25 / Shuhlapa 1: [printed witnesses located](Qala%2025/Shuhlapa%2001/README.md); no matching office text found in the pinned scrape.
-- [Qala 26](Qala%2026/README.md): opening and closing-line matches in separate offices only.
+- [Qala 26](Qala%2026/README.md): opening and the two closing d’Anide stanzas found in separate offices.
 - [Qala 27](Qala%2027/README.md): both boundaries confirmed in three witnesses, including a Chaldean selection.
-- [Qala 28](Qala%2028/README.md): three opening stanzas found; separately tuned departed ending unconfirmed.
+- [Qala 28](Qala%2028/README.md): three opening stanzas found; Bedjan refers to Qala 27 for the d’Anide ending, with intervening material still unconfirmed.
