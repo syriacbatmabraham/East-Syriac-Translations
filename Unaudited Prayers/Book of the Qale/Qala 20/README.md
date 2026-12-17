@@ -14,3 +14,17 @@ Thomas supplied these cues from Bedjan. The witnesses here are unaudited office 
 - **20.2:** The existing Eliya–Sleewa I Saturday Lelya stops at the supplied ending. Its subsequent two departed stanzas are retained as a separate office appendix; they correspond by incipit and ending to the [Qala 26 closing pair](../Qala%2026/README.md).
 - **20.3:** The terminal d’Anide is the stanza beginning *‘Anide- dEkalw*. It also appears at the end of Qala 27. The numbered heading, matching opening, and stanza sequence identify it here; the shared ending is not sufficient on its own.
 - The Lent witnesses are kept apart by tradition: Assyrian Ramsha and shorter Chaldean Subaa selections. The raw rubrics are unchanged.
+
+## 20.1: Bedjan’s closing d’Abun
+
+Thomas supplied the psalm cue followed by the complete stanza:
+
+```text
+Dnah Nuhraa bHeshokaa laTrise- (syame)
+Dnah Hwaa Nuhre-h dYulpaanaak Abun Zahyaa bKlhon Saawpe- (syame) d'Aamartaa
+wYabebw Klhon Shawyait
+Teshbohtaa lHad Alaahaa daByad Hube-h Etnasaht
+Slotaak Shuraa Tehwe Lan
+```
+
+Checked all 3,314 prayer records in the pinned Hudra.day scrape without pointing, syame, spaces, or punctuation. The psalm cue occurs in 495 records. The last line occurs in eight records but belongs to other stanzas. Neither the line beginning `Dnah Hwaa Nuhre-h dYulpaanaak` nor the distinctive `daByad Hube-h Etnasaht` turned up in the checked forms. The complete closing stanza, and a continuous 20.1 witness, remain unconfirmed in this scrape.
