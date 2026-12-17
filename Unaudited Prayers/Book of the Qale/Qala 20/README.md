@@ -4,7 +4,7 @@ Thomas supplied these cues from Bedjan. The witnesses here are unaudited office 
 
 | Shuhlapa | Bedjan opening | Bedjan closing cue | Scrape result |
 | --- | --- | --- | --- |
-| 1 | Arken Li Ednaak waShma’ Melay | Slotaak Shuraa Tehwe Lan (d’Abun) | No confirmed witness |
+| 1 | Arken Li Ednaak waShma’ Melay | Slotaak Shuraa Tehwe Lan (d’Abun) | Standalone Darmo witness found; no confirmed office witness |
 | 2 | Daawid Haaw Bar Aishay baZmiraate-h | Hus wEtrahm’layn | Confirmed, Lent VI Thursday |
 | 3 | bAimaamaa waBlelyaa | bAtraa dKe-ne- Msayrin Be-h | Confirmed, Lent V Tuesday; both scraped witnesses read Mdayrin |
 | 4 | bTar’aak Maaran Naaqe-shnaa | waHlaap Hesdaa wMuyaaqaa bHedraa wShubhaa Kalel Re-shayhon | Confirmed, Lent V Thursday |
@@ -28,3 +28,9 @@ Slotaak Shuraa Tehwe Lan
 ```
 
 Checked all 3,314 prayer records in the pinned Hudra.day scrape without pointing, syame, spaces, or punctuation. The psalm cue occurs in 495 records. The last line occurs in eight records but belongs to other stanzas. Neither the line beginning `Dnah Hwaa Nuhre-h dYulpaanaak` nor the distinctive `daByad Hube-h Etnasaht` turned up in the checked forms. The complete closing stanza, and a continuous 20.1 witness, remain unconfirmed in this scrape.
+
+## 20.1: Standalone Hudra hymn catalog
+
+[Arken Li Ednakh](https://hudra.day/hymns/arken-li-ednakh) matches the exact opening antiphon and first sung line and links a Darmo I (1961), p. 203 scan. Its Syriac rubric and description identify the **first** Shuhlapa, corroborated by [Namato’s 20.1 entry](https://namato.com/Content/Qaleh/MarAwa/QalehSort); the site's “Variant 2” badge conflicts with these sources. The online text gives the opening stanza only.
+
+The Darmo scan's closing d’Abun uses a different antiphon and stanza from Thomas’s Bedjan transcription above. It is a separate Assyrian print witness, not confirmation of the Bedjan ending or an appointed office occurrence. No scan transcription has been added to the scraped office texts.
