@@ -11,7 +11,7 @@ The files are plain-text liturgical witnesses, not a new edition of the Book of 
 - [Fr. Lawrance Namato’s Darmo-based Qale index](https://namato.com/Content/Qaleh/MarAwa/QalehSort) was used to cross-check the paired opening psalm cue and hymn, not to supply the full text. [Matheus Achan’s Kaitha](https://www.syriac-treasury.work/post/b3419c1c-ab55-46c9-bbc8-1da1a2d19e79) and [Eliya](https://www.syriac-treasury.work/post/dc4e94a9-fcc9-4e8f-b9b8-3e710d47b11a) Propers locate Qala 2.5, 18.5, and 17 in particular offices.
 - [Qala 9](Qala%2009/README.md): all five Shuhlape located in both traditions’ Rogation Wednesday texts; Bedjan’s closing direction for Shuhlapa 1 is a cross-reference.
 - [Qala 19](Qala%2019/README.md): opening and both closing d’Anide stanzas confirmed in five witnesses, with 30-, 28- and eight-stanza forms.
-- [Qala 20](Qala%2020/README.md): Shuhlape 2–5 bounded in both traditions; Shuhlapa 1 remains tentative.
+- [Qala 20](Qala%2020/README.md): Shuhlape 2–5 bounded in both traditions; Shuhlapa 1 is located in Hudra’s standalone hymn catalog, not the office scrape.
 - [Qala 22](Qala%2022/README.md) is a numbered notice, not a hymn, in both the Bedjan and Assyrian print witnesses. The numbering is preserved.
 
 - Qala 5 / Shuhlapa 1 occurs in First Wednesday of the Great Fast: Assyrian Ramsha (explicit Qala rubric) and Chaldean Sutoraya (shorter selection). The limits were checked against [Bedjan, pp. 52*–53*](https://drive.google.com/file/d/18c5CTNyuL5fgB48knWmrI-Keq8AI1WY2/view#page=28) and the setting is indexed by [Hudra.day, Darmo p. 56](https://hudra.day/hymns/slothan-mar-tehwe).
