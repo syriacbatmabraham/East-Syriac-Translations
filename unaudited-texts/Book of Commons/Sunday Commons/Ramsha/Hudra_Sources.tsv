@@ -1,0 +1,107 @@
+Slot	File	Status	Source within pinned snapshot	Locator	Notes
+1	01 - Glorification to God and Abun d-b-Shmayya/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 2-17	
+1	01 - Glorification to God and Abun d-b-Shmayya/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 1-12	Source omits explicit Amen before BarekMar; review against Assyrian and Common Doc.
+2	02 - Slotha d-Ramsha for Sundays/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 19-22	
+2	02 - Slotha d-Ramsha for Sundays/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 13-19	
+3	03 - Marmitha Advent till Denha/Syriac.txt	UNAUDITED	psalms/7037ae02-6933-4020-8b2f-e74af5ebea9d.json; prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	Psalter group 165; office lines 12–14, 63	Thomas’s continuous Marmitha arrangement; remove Psalm headings and repeat first pethgama with HalleluYahs as instructed.
+4	04 - Marmitha Otherwise/Syriac.txt	UNAUDITED	psalms/6577cfaa-c3a3-4ab5-ad75-71d20f856918.json; prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	Psalter group 161; office lines 12–14, 63	Thomas’s continuous Marmitha arrangement; remove Psalm headings and repeat first pethgama with HalleluYahs as instructed.
+5	05 - Slotha d-Besme/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 27-32	
+5	05 - Slotha d-Besme/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank line 27 and lines 30–35	Exhortation and Slotha, skipping Marmitha cue.
+6	06 - Onitha d-Besme/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 33-41	Explicitly repeated hymn.
+6	06 - Onitha d-Besme/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 36-41	Psalm 84 pair combined; repeat rubric.
+7	07 - Slotha Daqdum Laku Mara/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 42-46	
+7	07 - Slotha Daqdum Laku Mara/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json; prayers/e39621bc-21e0-428f-a6ec-060984a1b5b7.json	Annunciation I line 45; Apostles II line 35	Exhortation from Apostles II Chaldean line 35; Amen supplied. Closing doxology abbreviated.
+8	08 - Laku Mara/Alternate house verse - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank line 63	Both church and outside-church antiphon alternatives are explicitly printed; matches Common Doc.
+8	08 - Laku Mara/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 47-53	
+8	08 - Laku Mara/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 47-51	Repeated refrain abbreviated.
+9	09 - Slotha d-Wasar Laku Mara/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 54-59	
+9	09 - Slotha d-Wasar Laku Mara/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 53-56	Amen supplied per Common Doc.
+10	10 - Pointer Shuraya Daqdum/POINTER.md	POINTER (layout only)	Thomas layout 2026-12-22		
+11	11 - Slotha Daqdum Marya Qretak/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 67-72	
+11	11 - Slotha Daqdum Marya Qretak/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 92-93	Amen supplied per Common Doc.
+12	12 - Marya Qretak/Syriac.txt	UNAUDITED	psalms/1075fe5a-2709-4735-9156-3a865ca2071f.json	Beginning through Psalm 118 Nun, before Psalm 116	Matches Sunday Ramsha Common Doc sequence Psalms 140, 141, 118:105–112. Opening two lines before the repeat. No Psalm 116 or proper appended.
+13	13 - Pointer d-Marya Qretak/POINTER.md	POINTER (layout only)	Thomas layout 2026-12-22		
+14	14 - Slotha d-Wasar Marya Qretak/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 86-91	
+14	14 - Slotha d-Wasar Marya Qretak/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 111-114	Amen supplied per Common Doc.
+15	15 - Pointer Shuraya d-Wasar/POINTER.md	POINTER (layout only)	Thomas layout 2026-12-22		
+16	16 - Karozutha I/Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 155-203	Full Karozutha I, seasonal alternatives retained.
+16	16 - Karozutha I/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 138-191	Full Karozutha I, abbreviated responses preserved.
+17	17 - Karozutha II/Assyrian - cross-office witness.txt	UNAUDITED	prayers/8e73b922-8fe8-4d0b-afc7-04927d2d32b3.json	nonblank lines 200-267	Lent III Wednesday; matches Karozutha II incipit, conclusion and petitions. No ordinary Sunday occurrence found. Teacher lists differ.
+17	17 - Karozutha II/Chaldean - cross-office witness.txt	UNAUDITED	prayers/b82366f4-f074-414c-a595-aebfbc442ea2.json	nonblank lines 165-230	Holy Saturday Ramsha; matches Karozutha II in Sunday Common Doc. Sunday appointment requires review.
+18	18 - Karozutha III/Assyrian - cross-office witness.txt	UNAUDITED	prayers/8e73b922-8fe8-4d0b-afc7-04927d2d32b3.json	nonblank lines 273-282	Lent III Wednesday; five clauses and responses.
+18	18 - Karozutha III/Chaldean - cross-office witness.txt	UNAUDITED	prayers/b82366f4-f074-414c-a595-aebfbc442ea2.json	nonblank lines 232-241	Holy Saturday Ramsha; five clauses before entrustment, matches Sunday Common Doc.
+19	19 - Lak Marya Alahan/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 135-142	
+19	19 - Lak Marya Alahan/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 192-197	Amen supplied per Common Doc.
+20	20 - Qandisha/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 143-150	
+20	20 - Qandisha/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 198–201, before trailing exhortation	The Trisagion is written in a continuous line; following exhortation belongs to slot 21.
+21	21 - Slotha d-Qandisha/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 151-154	Source omits response; Amen added per project order.
+21	21 - Slotha d-Qandisha/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	end of line 201; lines 202–203	Trailing exhortation from source line 201; Amen supplied per Common Doc.
+22	22 - Imposition of Hands and Slotha d-Wasiliqe/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 155-162	
+22	22 - Imposition of Hands and Slotha d-Wasiliqe/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 204-209	Amen supplied per Common Doc.
+23	23 - Pointer Onitha d-Wasiliqe/POINTER.md	POINTER (layout only)	Thomas layout 2026-12-22		
+24	24 - Pointer Gospel and Repeated d-Marya Qretak/POINTER.md	POINTER (layout only)	Thomas layout 2026-12-22		
+25	25 - Slotha d-Shuraya Hallowing/Assyrian.txt	UNAUDITED	prayers/b9e4c587-6fd1-4e33-89ba-dc9f11960ad4.json	nonblank lines 240-243	Hallowing II; Hallowing rubric follows. Amen supplied per project.
+25	25 - Slotha d-Shuraya Hallowing/Chaldean.txt	UNAUDITED	prayers/7ff6f862-a973-4308-a58d-88842f308493.json	nonblank lines 205-206	Amen supplied per Common Doc.
+26	26 - Slotha d-Shuraya Holy Sleewa and Mushe/Assyrian.txt	UNAUDITED	prayers/d2a30d90-e28e-4fc8-b370-29b1c113b83f.json	nonblank lines 221–222	Mushe I; Amen supplied per Common Doc.
+26	26 - Slotha d-Shuraya Holy Sleewa and Mushe/Chaldean.txt	UNAUDITED	prayers/3f3ebe8a-288d-45c0-aa87-7861945ab154.json	nonblank lines 198-199	EliYah IV / Sleewa I; Chaldean Mushe also uses general prayer. Amen supplied per Common Doc.
+27	27 - Slotha d-Shuraya Lent Summer and EliYah before Holy Sleewa/Assyrian.txt	UNAUDITED	prayers/3486d539-fc7a-46da-88b3-ff9f477042d0.json	nonblank lines 174-177	Lent I; also Kaitha II Assyrian (2b87f52c lines 240–243). Earlier EliYah assignment follows Thomas; Chaldean differs.
+28	28 - Slotha d-Shuraya Apostles/Assyrian.txt	UNAUDITED	prayers/46515521-8e4d-4cc7-b6be-92518346e48e.json	nonblank lines 248-251	
+28	28 - Slotha d-Shuraya Apostles/Chaldean.txt	UNAUDITED	prayers/e39621bc-21e0-428f-a6ec-060984a1b5b7.json	nonblank lines 209-210	Amen supplied per Common Doc.
+29	29 - Slotha d-Shuraya Rest of Year/Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 174-177	
+29	29 - Slotha d-Shuraya Rest of Year/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 224-225	Amen supplied per Common Doc.
+30	30 - Pointer Final Shuraya/POINTER.md	POINTER (layout only)	Thomas layout 2026-12-22		
+31	31 - Abun d-b-Shmayya/Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 261-271	Closing farced Abun beginning with BarekMar.
+31	31 - Abun d-b-Shmayya/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 240–244 (ending before exhortation)	BarekMar supplied from Assyrian Sunday; following exhortation placed in slot 32.
+32	32 - Slawatha d-Abun d-b-Shmayya/01 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 273-275	Response placement follows project instructions.
+32	32 - Slawatha d-Abun d-b-Shmayya/01 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	end of line 244 and line 246	Exhortation from preceding source line 244. Amen per Thomas.
+32	32 - Slawatha d-Abun d-b-Shmayya/02 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 278-279	Response placement follows project instructions.
+32	32 - Slawatha d-Abun d-b-Shmayya/02 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 248-248	Response placement follows project instructions.
+33	33 - Slawatha d-Udrane/01 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 284-284	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/01 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 251-251	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/02 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 288-288	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/02 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 253-253	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/03 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 294-294	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/03 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 255-255	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/04 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 296-296	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/04 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 257-257	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/05 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 298-300	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/05 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 259-259	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/06 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 302-302	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/06 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 261-261	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/07 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 304-304	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/07 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 263-263	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/08 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 306-306	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/08 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 265-265	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/09 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 308-308	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/09 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 267-267	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/10 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 310-310	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/10 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 269-269	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/11 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 312-312	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/11 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 271-271	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/12 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 314-314	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/12 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 273-273	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/13 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 316-316	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/13 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 275-275	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/14 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 318-318	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/14 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 277-277	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/15 - Assyrian.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 320-320	Parallel matched by incipit; Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/15 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 279-279	Amen BarekMar per Thomas.
+33	33 - Slawatha d-Udrane/16 - Assyrian additional.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 322-322	Additional Assyrian blessing.
+33	33 - Slawatha d-Udrane/17 - Assyrian additional.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 324-324	Additional Assyrian blessing.
+33	33 - Slawatha d-Udrane/18 - Assyrian additional.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 326-326	Additional Assyrian blessing.
+34	34 - Slotha d-Mariam/Assyrian - combined intercession.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 330-334	Combined form including saints; no conjectural split.
+34	34 - Slotha d-Mariam/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 281-281	Amen BarekMar per project order.
+35	35 - Slotha d-Sleehe/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 283-283	Amen BarekMar per project order.
+36	36 - Slotha d-Qandishe/Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 285-285	Amen BarekMar per project order.
+37	37 - Huttame/00 - Assyrian preceding responsory.txt	UNAUDITED	prayers/5161d80f-04e7-4c29-8d8f-7cf93f2a0acb.json	nonblank lines 335-339	Before Huttamma; cross and command rubric.
+37	37 - Huttame/01 - Assyrian.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 229-229	
+37	37 - Huttame/01 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 290-290	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/02 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 292-292	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/03 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 294-294	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/04 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 296-296	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/05 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 298-298	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/06 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 300-300	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/07 - Chaldean.txt	UNAUDITED	prayers/19cd1425-17da-4114-acbf-02e2ec376a93.json	nonblank lines 302-302	Huttamma alternative; response added per Common Doc.
+37	37 - Huttame/08 - Assyrian additional.txt	UNAUDITED	prayers/34fe64be-cf52-4293-9b74-7245b81ca496.json	nonblank lines 393-395	Matches additional Huttamma in Common Doc; source headed Thursday after Nativity. Sunday use provisional.
+37	37 - Huttame/09 - Assyrian candidate.txt	UNAUDITED	prayers/34fe64be-cf52-4293-9b74-7245b81ca496.json	nonblank lines 397-399	Another general Huttamma in same source, not in Common Doc; review Sunday use.
+37	37 - Huttame/10 - Assyrian concluding response.txt	UNAUDITED	prayers/2aa91ba9-c897-433e-ae25-33a7e418dbcf.json	nonblank lines 230-232	

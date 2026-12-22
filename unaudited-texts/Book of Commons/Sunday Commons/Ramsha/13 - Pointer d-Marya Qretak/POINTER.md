@@ -1,0 +1,1 @@
+Instead of Psalm 116, take the appointed d-Marya Qretak from the Propria. Conclude as appointed with Glory and From Eternity, and repeat the opening two pethgame of Marya Qretak. Do not duplicate the doxology if already supplied in the proper.
