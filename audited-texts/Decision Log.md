@@ -50,3 +50,5 @@
 - Psalm 87:7, d'Aamrin: Thomas noted the Chaldean also has the supralinear grammatical dot, positioned above Ayin (Assyrian near Mim). Omit as agreed because the pointed ā–ī masculine plural Peal active participle is distinct from the passive participle, perfect, imperative and imperfect; retain original witnesses.
 
 - Psalm 87:7, Nehdon: Thomas approved omission of explicit qushaya on Daleth, following the Chaldean witness and earlier Qadisha precedent. Keep ܢܸܚܕܘܿܢ.
+
+- Psalm 87:6–7 final Pethgame: Thomas approved “This One was born there / The great ones who dwell in you rejoice / And all who have humbled themselves in you.” Be-ky refers to feminine Zion, not God; lowercase “you” here and in the earlier “Honorable things were spoken in you, O city of our God.” Present 'rejoice' accepted. Psalm 87 Syriac audit and harmonized English complete, subject to final review.
