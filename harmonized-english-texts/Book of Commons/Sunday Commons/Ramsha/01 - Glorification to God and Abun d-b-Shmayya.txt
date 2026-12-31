@@ -14,15 +14,15 @@ All: Holy, Holy, Thou art Holy
 All: Our Father who art in Heaven
 All: The heavens and the earth are full of the greatness of Thy glory
 All: Watchers and men cry out to You: Holy, Holy, Thou art Holy
-Presider: Our Father, who art in Heaven
+All: Our Father, who art in Heaven
 All: Hallowed be Thy Name
 All: May Thy Kingdom come
-All: [And] let Thy desire be: on earth as it is in Heaven
+All: And let Thy desire be: on earth as it is in Heaven
 All: Give us this day the bread we need
 All: And release us our debts and sins, as we have released our debtors
 All: Do not bring us to testing
 All: But deliver us from the Evil One
-All: For Thine is the Kingdom, the power and the glory, unto the Age of ages. Amen
+All: For Thine is the Kingdom, the power and the glorification, unto the Age of ages. Amen
 Presider: Glory to the Father, to the Son, and to the Ruha d'Qudsha
 All: From Eternity and unto Eternity, amen amen
 Presider: Our Father, who art in Heaven
