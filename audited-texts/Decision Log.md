@@ -32,3 +32,5 @@
 - Psalm 87:4, sixth Pethgama: Thomas approved “Behold the Philistine, Tyre, and the people of Ethiopia.” Philistine is a singular collective English rendering of the Syriac plural ethnonym Pleshtaaye; dKushaaye likewise names the Cushites/Ethiopians, preceded by 'Ammaa (people). Preserve the Syriac plural pointing, and do not change either witness.
 
 - Psalm 87:4, seventh Pethgama: ܗܵܢܵܐ ܐܸܬ݂ܝܼܠܸܕ݂ ܬܲܡܵܢ audited against Ksawa p. 282* and Assyrian Psalter p. 322. Thomas approved replacing the scrape's single supralinear grammatical dot on Mim in ܬܲܡ̇ܢ with the zqapa printed in both witnesses. English awaits the next Pethgama review.
+
+- Psalm 87:5, eighth Pethgama: ܘܲܠܨܸܗܝܘܿܢ ܐܸܬ݂ܐ̱ܡܲܪ audited against Ksawa p. 282* and Assyrian Psalter p. 322. The printed under-stroke near second Aleph (slanted in the Chaldean, horizontal beneath Aleph in Assyrian) is the same articulator as previously approved for Shat'esawhy; retain on Aleph as U+0331. Thomas explicitly approved this. Scrape omits it. English awaits approval.
