@@ -18,3 +18,5 @@
 - Psalm 87:2, third Pethgama approved: ܛܵܒ݂ ܡ̣ܢ ܟܠܗܘܿܢ ܡܲܫܟ݁ܢܵܘ̈ܗܝ ܕܝܲܥܩܘܿܒ݂. Both Ksawa p. 281* and Assyrian Psalter p. 322 add the grammatical dot beneath Mim in M_n and rukkakha on the final Beth of dYaqob, absent from the scrape. English: “More than all the dwellings of Yaqob.”
 
 - Psalm 87:3, fourth Pethgama audited against Ksawa pp. 281*–282* and Assyrian Psalter p. 322: ܝܲܩܝܼܪ̈ܵܬ݂ܵܐ ܐܸܬ݂ܡܲܠܲܠ ܒܹܟ݂ܝ ܩܪܝܼܬܹܗ ܕܐܲܠܵܗܲܢ. All five words agree with the scrape. Current English approved: “Honorable things have been spoken of you, O city of our God.” Anticipatory possessive suffix on Qreethe-h, as on Mashknaawhy in the previous Pethgama; no redundant English possessive.
+
+- Psalm 87:2, Thomas chose “More than all the tents of Yaqob,” preserving our existing Mashknaa = Tent convention and the explicit plural. Compare the glossary's Psalm 15 and 91 and the Hallowing I Lelya juxtaposition of Psalm 87 with the Tabernacle of Mushe. Qreetha and the final English phrasing of Psalm 87:3 remain under review.
