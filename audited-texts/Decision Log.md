@@ -74,3 +74,5 @@
 - Psalm 88, Ahettany: both scans show grammatical point below first Taw alongside Qushaya. The perfect with first-singular object has 2ms ending -tāny versus 3fs -tany (Classical Syriac Course Book, §10.4, p. 77). Zqapa on second Taw distinguishes these forms. The pinned corpus has 35 exact occurrences without the extra point and 3 with Rukkakha instead of Qushaya, all in the same Psalm verse. Omit redundant grammatical point; retain Qushaya according to both scans. Harmonized ܐܲܚܸܬ݁ܬܵܢܝ.
 
 - Psalm 88, pethgama 15, Smakh: both printed witnesses have a sublinear grammatical dot on Semkath. Omit it in the harmonized text: the vocalism distinguishes the perfect from Saamekh and other forms, and two exact corpus occurrences of this verse omit the point. Retain Kap rukkakha.
+
+- Psalm 88, pethgama 16, Mahshoolayk: both printed witnesses place Syame on Shin; move to Yodh in the harmonized text, matching all 43 exact occurrences in the digital corpus (8 Chaldean Hours, 32 Assyrian Hours, 3 Psalter). Preserve the source placements separately.
