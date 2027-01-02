@@ -76,3 +76,5 @@
 - Psalm 88, pethgama 15, Smakh: both printed witnesses have a sublinear grammatical dot on Semkath. Omit it in the harmonized text: the vocalism distinguishes the perfect from Saamekh and other forms, and two exact corpus occurrences of this verse omit the point. Retain Kap rukkakha.
 
 - Psalm 88, pethgama 16, Mahshoolayk: both printed witnesses place Syame on Shin; move to Yodh in the harmonized text, matching all 43 exact occurrences in the digital corpus (8 Chaldean Hours, 32 Assyrian Hours, 3 Psalter). Preserve the source placements separately.
+
+- Psalm 88, pethgama 16, Aytit: omit the sublinear grammatical dot beneath the initial Yodh in the harmonized form. Retain both Taw Qushaye and Hbaasa. Second-person Aytit (final hard Taw) contrasts with first-person Aytith (final soft Taw, Mark 9:17) and feminine Atyat (Ptaha in place of Hbaasa); all 45 exact corpus examples omit the extra dot.
